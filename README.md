@@ -2,92 +2,185 @@
 
 
 
-## Getting started
+###Main Idea
+#Creating an AI assistant that helps builders, engineers, and private developers quickly find information about:
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Building codes and regulations (SNiP, GOST, British Standart , EAC)
+Construction technologies
+Material characteristics
+Calculations and formulas
+Occupational safety
+Typical errors and solutions
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+@Problem Statement
+Based on practice, the construction documentation is fragmented, voluminous, and difficult to quickly find. Professionals spend a lot of time searching for the necessary information in various sources.
 
-## Add your files
+#Core Concepts
+Key Features:
+Semantic Search - search by the meaning of the query, not just keywords
+Context-Aware Responses - responses taking into account the construction context
+Source Citation - links to information sources (SNiP, GOST)
+Multi-Domain Coverage - coverage of different areas of construction
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+#Use Cases
 
-```
-cd existing_repo
-git remote add origin https://autocode.git.epam.com/hdedushka/construction-ai-assistant.git
-git branch -M main
-git push -uf origin main
-```
+"What is the minimum wall thickness for a residential building?"
+"Foundation Requirements for Heaving Soils"
+"How to Calculate the Amount of Cement for M300 Concrete?"
+"Electrical Safety Rules for Construction Sites"
 
-## Integrate with your tools
 
-- [ ] [Set up project integrations](https://autocode.git.epam.com/hdedushka/construction-ai-assistant/-/settings/integrations)
 
-## Collaborate with your team
+##Dataset Concept
+#Data Sources
+1. Building Codes & Standards
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+SNiP 2.08.01-89 (Residential Buildings)
+SNiP 3.03.01-87 (Load-Bearing and Enclosing Structures)
+GOST for Building Materials
+Safety Regulations
+Britsh standard 2019
 
-## Test and Deploy
+2. Construction Materials Database
 
-Use the built-in continuous integration in GitLab.
+Characteristics: concrete, brick, wood, metal
+Technical parameters (strength, thermal conductivity, weight)
+Application Areas
+$Cost and Consumption & not yet
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+3. Technical Guides
 
-***
+Foundation Technologies
+Roofing
+Finishing Materials
+Heating and Ventilation Systems
 
-# Editing this README
+4. Common Issues & Solutions
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+Wall Cracks
+Freezing Corners
+Roof Leaks
+Incorrect Calculations
 
-## Suggestions for a good README
+#Data Structure Example
+json{
+"id": "doc_001",
+"category": "standards",
+"title": "SNiP 2.08.01-89 - Thickness of Load-Bearing Walls",
+"content": "Minimum Thickness of Load-Bearing Walls...",
+"metadata": {
+"source": "SNiP 2.08.01-89",
+"section": "3.2",
+"keywords": ["walls", "thickness", "load-bearing structures"],
+"relevance_score": 0.95
+}
+}
+Dataset Size
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+Minimum: 50-100 documents (fragments)
+Categories: 4-6 main sections
 
-## Name
-Choose a self-explaining name for your project.
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+###System Architecture
+Component Diagram
+┌────────────────────────────────┐
+│   User UI (Streamlit Web App)  │ 
+└──────┬─────────────────────────┘
+       │
+       ▼
+┌──────────────────────────────────────┐
+│  RAG Orchestrator (ConstructionRAG)  │
+└──────┬──────┬────────────────────────┘
+       │      │
+       │      ▼
+       │  ┌──────────────┐                         
+       │  │     LLM      │ (Local Ollama 3b)         │
+       │  └──────┬───────┘                           │
+       │          ───────────────────────────────────
+       ▼
+┌──────────────┐      ┌─────────────────┐
+│  Embeddings  │◄────►│  Vector Store   │
+│   Service    │      │   (ChromaDB)    │
+└──────────────┘      └─────────────────┘
+Data Flow (RAG Pipeline)
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+User Query → "Minimum Thickness of Load-Bearing Walls..."
+Query Embedding → Convert to vector
+Vector Search → Find top-K similar documents (K=3-5)
+Context Building → Combine query + retrieved docs
+LLM Generation → Generate answer with context
+Response → Formatted answer with sources
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+Technical Details
+Technology Stack
+#Core Components
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+Programming Language: Python 3.12+
+Vector Database: ChromaDB (локальная, персистентная)
+Embedding Model: sentence-transformers/paraphrase-multilingual-mpnet-base-v2 (для русского языка)
+LLM : Claude API (Anthropic) или OpenAI GPT-4
+UI Framework: Streamlit
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+#Libraries
+pythonchromadb==0.4.22           # Vector database
+sentence-transformers==2.3.1  # Embeddings
+LLM          # Ollama client
+streamlit==1.31.0          # UI
+python-dotenv==1.0.0       # Environment variables
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+# Configuration
+Model: paraphrase-multilingual-mpnet-base-v2
+Vector Dimension: 768
+Distance Metric: Distance
+Chunk Size: 500-800 tokens
+Overlap: 100 tokens
 
-## License
-For open source projects, say how it is licensed.
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+
+##Implementation Requirements
+#Functional Requirements
+
+User can input construction-related questions 
+System retrieves relevant documents from knowledge base
+LLM generates answers based on retrieved context
+Responses include source citations (СНиП/ГОСТ references)
+Support for follow-up questions in conversation
+
+Non-Functional Requirements
+
+Response Time: < 5 seconds per query
+Accuracy: Retrieved docs must be relevant (>0.7 similarity)
+Language: Primary Russian, fallback English
+Scalability: Handle 100-500 documents initially
+Persistence: Database state saved between sessions
+
+Data Requirements
+
+Minimum 50 annotated documents
+Each document must have:
+
+Clear title
+Category/section
+Source reference
+Quality content (no duplicates)
+
+
+Balanced coverage across categories
+
+
+##Limitations & Constraints
+Technical Limitations
+
+Local Deployment Only 
+Static Knowledge Base 
+Context Window -  (~8K-100K)
+
+
+Performance Constraints
+Embedding generation: ~0.1-0.5 сек на документ
+LLM calls: low

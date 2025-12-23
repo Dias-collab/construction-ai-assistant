@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "en_snip_001",
+    "category": "standards",
+    "title": "Minimum Thickness of Load-Bearing Masonry Walls",
+    "content": "According to Eurocode 6 (EN 1996-1-1), the minimum thickness of load-bearing masonry walls in residential buildings up to two stories should be at least 250 mm when using solid clay bricks. For buildings in seismic zones or with higher loads, a thickness of 300–380 mm is recommended. Thermal performance must comply with local energy codes (e.g., Part L in the UK).",
+    "metadata": {
+      "source": "Eurocode 6 (EN 1996-1-1)",
+      "section": "Section 5.3 – Wall Design",
+      "keywords": ["masonry", "wall thickness", "load-bearing", "Eurocode", "bricks"]
+    }
+  },
+  {
+    "id": "en_snip_002",
+    "category": "standards",
+    "title": "Frost Depth and Foundation Design in Cold Climates",
+    "content": "Per ACI 318-19 and ASCE 7, foundations in regions with seasonal frost must extend below the local frost depth. In Zone 5 (e.g., Minnesota, USA), this is typically 1.2–1.5 m. Frost-protected shallow foundations (FPSF) are permitted per NAHB guidelines if insulated and drained properly. Drainage layers and perimeter insulation (min. R-10) are required to prevent heave.",
+    "metadata": {
+      "source": "ACI 318-19, ASCE 7-22",
+      "section": "Chapter 18 – Foundations",
+      "keywords": ["foundation", "frost depth", "frost heave", "ACI", "cold climate"]
+    }
+  },
+  {
+    "id": "en_material_001",
+    "category": "materials",
+    "title": "Concrete Grade C25/30 – Properties and Mix Design",
+    "content": "Concrete C25/30 (equivalent to M30 in some systems) has a characteristic compressive strength of 25 MPa at 28 days. Typical mix per m³: 320 kg cement (CEM I 42.5R), 750 kg sand (0–4 mm), 1050 kg gravel (4–20 mm), 175 L water, w/c ratio = 0.55. Used for slabs, beams, and non-aggressive environments. Durability class: XC1 per EN 206. Slump: 100–150 mm for pumpable concrete.",
+    "metadata": {
+      "source": "EN 206:2013, BS 8500-2",
+      "keywords": ["concrete", "C25/30", "mix design", "strength", "durability"]
+    }
+  },
+  {
+    "id": "en_material_002",
+    "category": "materials",
+    "title": "Structural Steel S355 – Mechanical Properties",
+    "content": "S355 steel (EN 10025-2) is a common structural grade with minimum yield strength of 355 MPa. Tensile strength: 470–630 MPa. Elongation: ≥20%. Impact toughness: 27 J at -20°C (S355J2). Used in beams, columns, and frames. Weldable with standard procedures; preheating required for thickness >30 mm or low ambient temperatures.",
+    "metadata": {
+      "source": "EN 10025-2:2019",
+      "keywords": ["steel", "S355", "yield strength", "structural", "welding"]
+    }
+  },
+  {
+    "id": "en_calc_001",
+    "category": "calculations",
+    "title": "Concrete Volume and Rebar Estimate for Slab",
+    "content": "For a 10 m × 12 m reinforced concrete slab, 200 mm thick: volume = 10 × 12 × 0.2 = 24 m³. Assume rebar @ 80 kg/m³ → 24 × 80 = 1,920 kg. Add 10% wastage → 2,112 kg. Cost estimate (2024): concrete @ $120/m³ → $2,880; rebar @ $0.90/kg → $1,900. Total material: ~$4,800. Labor: ~$3,000. Total: ~$7,800.",
+    "metadata": {
+      "keywords": ["slab", "concrete", "rebar", "quantity", "cost estimate"]
+    }
+  },
+  {
+    "id": "en_calc_002",
+    "category": "calculations",
+    "title": "Roof Load Calculation (Snow + Dead Load)",
+    "content": "In Climate Zone 3 (US), ground snow load = 1.5 kPa. Roof snow load (sloped, 30°) = 0.7 × 1.5 = 1.05 kPa. Dead load (tiles, structure) = 0.8 kPa. Total = 1.85 kPa. For 80 m² roof → 148 kN total load. Distributed to rafters @ 600 mm c/c → each rafter supports 0.6 m × 1.85 kPa = 1.11 kN/m. Design for bending and deflection per Eurocode 5 or NDS.",
+    "metadata": {
+      "keywords": ["roof", "snow load", "dead load", "structural design", "rafter"]
+    }
+  },
+  {
+    "id": "en_guide_001",
+    "category": "guides",
+    "title": "Installing a Damp-Proof Course (DPC) in Masonry Walls",
+    "content": "A DPC must be installed at least 150 mm above external ground level per BS 5628-3. Use flexible bituminous or plastic membrane (min. 0.5 mm thick). Lay continuously under the first course of bricks. Overlap joints by 100 mm and seal with compatible tape. Ensure no mortar droppings penetrate the DPC. Integrate with cavity tray and weep holes in cavity walls.",
+    "metadata": {
+      "source": "BS 5628-3:2005",
+      "keywords": ["DPC", "damp proof", "masonry", "moisture", "building code"]
+    }
+  },
+  {
+    "id": "en_guide_002",
+    "category": "guides",
+    "title": "Best Practices for Concrete Curing",
+    "content": "Concrete must be cured to retain moisture for ≥7 days (28 days for high-strength). Methods: 1) Wet burlap or hessian covered with plastic sheeting; 2) Liquid membrane-forming curing compounds (ASTM C309); 3) Continuous water ponding/spraying. Avoid curing in direct sun or wind. Temperature >10°C required. Early drying causes plastic shrinkage cracks and reduced strength.",
+    "metadata": {
+      "source": "ACI 308R-16",
+      "keywords": ["concrete", "curing", "strength", "moisture retention", "cracking"]
+    }
+  },
+  {
+    "id": "en_safety_001",
+    "category": "safety",
+    "title": "Fall Protection Requirements (OSHA 1926.501)",
+    "content": "OSHA mandates fall protection for construction work at heights ≥1.8 m (6 ft). Acceptable systems: 1) Guardrail systems (top rail 42±3 inches); 2) Safety net systems (max. 8 m below work); 3) Personal fall arrest systems (PFAS) with anchorage, full-body harness, lanyard, and deceleration device. PFAS must limit arrest force to ≤8 kN and have ≤1.8 m clearance.",
+    "metadata": {
+      "source": "OSHA 1926.501, 1926.502",
+      "keywords": ["fall protection", "OSHA", "safety", "harness", "construction"]
+    }
+  },
+  {
+    "id": "en_safety_002",
+    "category": "safety",
+    "title": "Electrical Safety on Construction Sites (NFPA 70E)",
+    "content": "All temporary power must comply with NFPA 70E and NEC Article 590. Use GFCI protection for all 125V, 15–20A outlets. Extension cords must be 3-wire, grounded. Panelboards require lockout/tagout (LOTO) during maintenance. Only qualified persons may work within arc-flash boundaries. PPE: voltage-rated gloves, arc-rated clothing for energized work.",
+    "metadata": {
+      "source": "NFPA 70E, NEC 2023",
+      "keywords": ["electrical safety", "GFCI", "NFPA", "LOTO", "arc flash"]
+    }
+  },
+  {
+    "id": "en_problem_001",
+    "category": "problems",
+    "title": "Efflorescence on Brick Walls – Causes and Remediation",
+    "content": "Efflorescence (white salt deposits) is caused by water-soluble salts migrating to the surface as moisture evaporates. Sources: groundwater, mortar, or masonry units. Prevention: 1) Proper drainage; 2) DPC installation; 3) Use low-alkali cement. Remediation: 1) Dry brush; 2) Mild acid wash (1:10 vinegar/water); 3) Commercial efflorescence removers. Do not seal until fully dry—traps moisture.",
+    "metadata": {
+      "keywords": ["efflorescence", "brick", "masonry", "moisture", "salts", "remediation"]
+    }
+  },
+  {
+    "id": "en_problem_002",
+    "category": "problems",
+    "title": "Thermal Bridging at Balconies and Lintels",
+    "content": "Thermal bridges at balconies or concrete lintels cause interior condensation and heat loss. Heat flow can be 2–5× higher than insulated wall areas. Solution: 1) Use thermal break materials (e.g., Schöck Isokorb); 2) Insulate the entire balcony slab; 3) Apply continuous insulation on exterior. Verify with thermal imaging during commissioning.",
+    "metadata": {
+      "keywords": ["thermal bridge", "balcony", "lintel", "insulation", "energy loss"]
+    }
+  },
+  {
+    "id": "en_cost_001",
+    "category": "calculations",
+    "title": "Approximate Cost to Build a 100 m² Single-Family Home (EU)",
+    "content": "As of 2024, average construction cost in Western Europe: €1,800–€2,500/m². For 100 m²: €180,000–€250,000. Breakdown: foundations (8%), structure (20%), envelope (25%), MEP (15%), finishes (20%), fees/contingency (12%). Turnkey cost with land: €250,000–€350,000. Timber frame reduces cost by 10–15% vs. masonry.",
+    "metadata": {
+      "keywords": ["construction cost", "house", "budget", "Europe", "square meter rate"]
+    }
+  },
+  {
+    "id": "en_guide_003",
+    "category": "guides",
+    "title": "Installing Rigid Foam Insulation on Exterior Walls",
+    "content": "Use extruded polystyrene (XPS) or mineral wool boards (≥100 mm thick). Attach with adhesive and mechanical fasteners (6–8 per m²). Joints must be staggered and taped. Install drainage plane behind cladding. Maintain ventilation gap if using rainscreen. Fire safety: use non-combustible materials near boundaries (Euroclass A2-s1,d0).",
+    "metadata": {
+      "source": "ISO 6946, EN 13501-1",
+      "keywords": ["insulation", "exterior", "rigid foam", "thermal performance", "fire rating"]
+    }
+  },
+  {
+    "id": "en_material_003",
+    "category": "materials",
+    "title": "Plywood Grades for Formwork (BS 1088 vs. Local)",
+    "content": "BS 1088 marine plywood is ideal for concrete formwork: void-free core, bonded with WBP (weather-boil-proof) glue. Thickness: 18–25 mm. Reuse: 20–50 times if handled properly. Local alternatives: ACX or Baltic birch. Avoid OSB—it swells when wet. Coat with form oil to ease release and extend life.",
+    "metadata": {
+      "source": "BS 1088:2003",
+      "keywords": ["plywood", "formwork", "BS 1088", "concrete", "reuse"]
+    }
+  },
+  {
+    "id": "en_snip_003",
+    "category": "standards",
+    "title": "Minimum Reinforcement in Concrete Beams (ACI 318)",
+    "content": "ACI 318-19 requires minimum tensile reinforcement in beams: As,min = (3√f'c / fy) × bw × d, but not less than (200/fy) × bw × d. For f'c = 28 MPa, fy = 420 MPa: As,min ≈ 1.4% of gross area. Prevents brittle failure. Maximum reinforcement limited to ensure ductility (ρ ≤ 0.75 ρ_balanced).",
+    "metadata": {
+      "source": "ACI 318-19, Section 9.6",
+      "keywords": ["reinforcement", "beam", "concrete", "ACI", "ductility"]
+    }
+  },
+  {
+    "id": "en_snip_004",
+    "category": "standards",
+    "title": "Stair Design Requirements (IBC 2021)",
+    "content": "IBC 2021: riser height max 190 mm (7.75 in), min 127 mm (5 in). Tread depth min 279 mm (11 in). Headroom ≥2032 mm (80 in). Handrails 864–965 mm (34–38 in) high. Guardrails required if rise >762 mm (30 in). Maximum rise per flight: 3.66 m (12 ft). Landings ≥762 mm (30 in) long at top/bottom.",
+    "metadata": {
+      "source": "IBC 2021, Section 1011",
+      "keywords": ["stairs", "IBC", "riser", "tread", "handrail", "building code"]
+    }
+  },
+  {
+    "id": "en_material_004",
+    "category": "materials",
+    "title": "Properties of Cross-Laminated Timber (CLT)",
+    "content": "CLT is engineered wood with layers (3–7) glued orthogonally. Density: 380–450 kg/m³. Bending strength: 20–30 MPa. Fire resistance: 30–90 min (charring rate ~0.7 mm/min). Used for walls, floors, roofs. Advantages: fast assembly, low carbon. Must be protected from rain during construction. Standards: EN 16351, ANSI/APA PRG 320.",
+    "metadata": {
+      "source": "EN 16351:2021",
+      "keywords": ["CLT", "timber", "mass timber", "sustainability", "fire resistance"]
+    }
+  },
+  {
+    "id": "en_calc_003",
+    "category": "calculations",
+    "title": "Brickwork Quantity Estimate",
+    "content": "Standard brick size: 215 × 102.5 × 65 mm. With 10 mm mortar joint: effective size 225 × 112.5 × 75 mm. Bricks per m² (single skin): 1 / (0.225 × 0.075) ≈ 59.3 → 60 bricks/m². For 50 m² wall: 3,000 bricks. Add 5% wastage → 3,150 bricks. Mortar: 0.02 m³/m² → 1.0 m³ total. Sand: 1 m³, cement: 6 bags (50 kg each).",
+    "metadata": {
+      "keywords": ["brick", "quantity", "estimation", "mortar", "construction"]
+    }
+  },
+  {
+    "id": "en_guide_004",
+    "category": "guides",
+    "title": "Installing Underfloor Heating in Concrete Slabs",
+    "content": "Embed PEX-a tubing (16 mm OD) in screed above insulation. Spacing: 150–200 mm near edges, 200–300 mm in center. Max loop length: 100 m. Insulation below: min. 50 mm EPS (λ=0.035 W/mK). Pressure test system before pouring (6 bar, 24 hrs). Curing: 21 days before heating. Max floor surface temp: 29°C (living areas).",
+    "metadata": {
+      "source": "BS EN 1264-2",
+      "keywords": ["underfloor heating", "PEX", "screed", "insulation", "hydronic"]
+    }
+  },
+  {
+    "id": "en_safety_003",
+    "category": "safety",
+    "title": "Silica Dust Exposure Limits (OSHA PEL)",
+    "content": "OSHA PEL for respirable crystalline silica: 50 μg/m³ (8-hour TWA). Engineering controls required: water suppression or HEPA vacuum during cutting/grinding. Respirators (N95 minimum) if exposure >25 μg/m³. Medical surveillance and training mandatory. Table 1 of OSHA 1926.1153 specifies tasks and controls.",
+    "metadata": {
+      "source": "OSHA 1926.1153",
+      "keywords": ["silica", "dust", "OSHA", "respirable", "construction health"]
+    }
+  },
+  {
+    "id": "en_problem_003",
+    "category": "problems",
+    "title": "Cracking in Concrete Slabs – Plastic Shrinkage",
+    "content": "Plastic shrinkage cracks appear within hours of pouring, typically parallel to wind direction. Caused by rapid surface drying (high temp, low humidity, wind). Prevention: 1) Use windbreaks/sunshades; 2) Mist surface before finishing; 3) Apply curing compound immediately after troweling. Avoid overworking the surface.",
+    "metadata": {
+      "keywords": ["concrete crack", "plastic shrinkage", "slab", "curing", "weather"]
+    }
+  },
+  {
+    "id": "en_cost_002",
+    "category": "calculations",
+    "title": "Cost Comparison: Timber Frame vs. Masonry Wall",
+    "content": "Timber frame (200 mm): €85/m² (materials + labor). Masonry (300 mm brick + block): €140/m². Savings: €55/m² → €5,500 on 100 m² house. But timber requires better airtightness detailing and fire protection. Overall project duration 20–30% shorter with timber. Suitable for most climates with proper detailing.",
+    "metadata": {
+      "keywords": ["cost comparison", "timber frame", "masonry", "wall system", "efficiency"]
+    }
+  },
+  {
+    "id": "en_material_005",
+    "category": "materials",
+    "title": "Expanded Polystyrene (EPS) Insulation – Performance Data",
+    "content": "EPS density: 15–30 kg/m³. Thermal conductivity: λ = 0.032–0.038 W/m·K. Compressive strength: 70–300 kPa (depends on density). Water absorption: <4% by volume. Non-toxic, recyclable. Not suitable for direct exposure—requires render or cladding. Fire class: Euroclass E (requires fire retardants for higher rating).",
+    "metadata": {
+      "source": "EN 13163",
+      "keywords": ["EPS", "insulation", "thermal conductivity", "compressive strength"]
+    }
+  },
+  {
+    "id": "en_snip_005",
+    "category": "standards",
+    "title": "Fire Resistance of Structural Elements (EN 1992-1-2)",
+    "content": "Concrete columns 300×300 mm with 25 mm cover achieve R60 (60-min fire resistance). Beams 250×400 mm with 30 mm cover: R90. Required cover increases with fire class (R30 to R180). Use C25/30 concrete or higher. Avoid spalling by using polypropylene fibers (1–2 kg/m³).",
+    "metadata": {
+      "source": "Eurocode 2 Part 1-2",
+      "keywords": ["fire resistance", "concrete", "Eurocode", "spalling", "structural"]
+    }
+  },
+  {
+    "id": "en_guide_005",
+    "category": "guides",
+    "title": "Waterproofing Flat Roofs with EPDM Membrane",
+    "content": "EPDM (ethylene propylene diene monomer) membrane: 1.1–1.5 mm thick. Installed loose-laid, ballasted, or fully adhered. Seam welding: adhesive or tape. Details: 150 mm upstands at edges, sealed with termination bar. Ballast: 50–80 kg/m² gravel or pavers. Lifespan: 30–50 years. Compatible with insulation below.",
+    "metadata": {
+      "source": "ASTM D4637",
+      "keywords": ["EPDM", "flat roof", "waterproofing", "membrane", "ballast"]
+    }
+  },
+  {
+    "id": "en_calc_004",
+    "category": "calculations",
+    "title": "Roof Rafter Size Calculation (Span 4 m)",
+    "content": "For a 4 m span, live load 1.5 kN/m², dead load 0.5 kN/m² → total 2.0 kN/m². Load per rafter (600 mm spacing): w = 2.0 × 0.6 = 1.2 kN/m. Max bending moment: M = wL²/8 = (1.2 × 4²)/8 = 2.4 kNm. Use C24 timber: f_b = 7.5 MPa. Required section modulus Z = M/f = 2.4e6 / 7.5 = 320,000 mm³. 150×100 mm (Z=375,000 mm³) is sufficient.",
+    "metadata": {
+      "keywords": ["rafter", "timber", "structural calculation", "span", "bending"]
+    }
+  },
+  {
+    "id": "en_safety_004",
+    "category": "safety",
+    "title": "Trench Safety (OSHA 1926 Subpart P)",
+    "content": "Trenches ≥1.5 m (5 ft) deep require protective systems: 1) Sloping (max 1:1 for Type C soil); 2) Shoring (hydraulic or timber); 3) Shielding (trench box). Daily inspections by competent person. No spoils within 0.6 m of edge. Atmospheric testing required if >4 m deep or hazardous vapors suspected.",
+    "metadata": {
+      "source": "OSHA 1926.652",
+      "keywords": ["trench", "excavation", "shoring", "OSHA", "competent person"]
+    }
+  },
+  {
+    "id": "en_problem_004",
+    "category": "problems",
+    "title": "Mold Growth Behind Interior Insulation",
+    "content": "Mold occurs when warm, moist indoor air condenses on cold sheathing. Caused by: 1) Interior insulation without vapor control; 2) Air leakage paths. Solution: 1) Use smart vapor retarder (e.g., INTELLO); 2) Ensure airtightness on interior side; 3) Provide ventilation. Never install impermeable insulation (e.g., XPS) on interior of cold-climate walls.",
+    "metadata": {
+      "keywords": ["mold", "insulation", "condensation", "vapor barrier", "airtightness"]
+    }
+  },
+  {
+    "id": "en_cost_003",
+    "category": "calculations",
+    "title": "Labor Cost for Bricklaying (UK 2024)",
+    "content": "Skilled bricklayer: £22–£28/hour. Output: 300–400 bricks/day. Cost per 1,000 bricks: £300–£400 (labor only). For 10 m² wall (~600 bricks): £180–£240. Add scaffolding, mortar, and waste → total ~£30–£40/m². Faster with brick ties and block inner leaf.",
+    "metadata": {
+      "keywords": ["bricklaying", "labor cost", "UK", "construction rate", "productivity"]
+    }
+  },
+  {
+    "id": "en_material_006",
+    "category": "materials",
+    "title": "Portland Cement Types (ASTM C150)",
+    "content": "Type I: General purpose. Type II: Moderate sulfate resistance. Type III: High early strength (1-day strength ≈ 3-day Type I). Type IV: Low heat of hydration (mass concrete). Type V: High sulfate resistance. Use Type III for cold weather or fast demolding. Store dry—moisture causes premature hydration.",
+    "metadata": {
+      "source": "ASTM C150/C150M",
+      "keywords": ["cement", "Portland", "Type I", "Type III", "ASTM"]
+    }
+  },
+  {
+    "id": "en_snip_006",
+    "category": "standards",
+    "title": "Minimum Energy Performance (EU Energy Performance Directive)",
+    "content": "As of 2023, all new residential buildings in the EU must be 'nearly zero-energy buildings' (NZEB). Typical requirements: U-value walls ≤0.20 W/m²K, roof ≤0.15, windows ≤1.3. Primary energy demand ≤50–90 kWh/m²/year (varies by country). On-site renewable energy (e.g., PV) often required.",
+    "metadata": {
+      "source": "EU EPBD 2018/844",
+      "keywords": ["NZEB", "energy efficiency", "U-value", "EU directive", "sustainability"]
+    }
+  },
+  {
+    "id": "en_guide_006",
+    "category": "guides",
+    "title": "Installing Cavity Wall Insulation",
+    "content": "Blow mineral wool or EPS beads into 50–100 mm cavity. Ensure cavity clean and free of mortar droppings. Install weep holes every 450 mm. Use certified installer—improper fill causes cold spots. Do not insulate if cavity <50 mm or wall exposed to driving rain. Verify with thermal imaging post-installation.",
+    "metadata": {
+      "keywords": ["cavity wall", "insulation", "mineral wool", "energy efficiency", "retrofit"]
+    }
+  },
+  {
+    "id": "en_calc_005",
+    "category": "calculations",
+    "title": "Water Demand Calculation for Residential Building",
+    "content": "Per IPC: average daily use = 150 L/person/day. For 4-person home: 600 L/day. Peak hourly demand ≈ 100 L/h. Pipe sizing: main supply ≥25 mm diameter. Storage tank: 1,000 L. Hot water: 50 L/person → 200 L storage. Recovery rate: 3 kW heater raises 100 L by 40°C in 1.5 hrs.",
+    "metadata": {
+      "source": "International Plumbing Code (IPC)",
+      "keywords": ["water demand", "plumbing", "residential", "pipe sizing", "hot water"]
+    }
+  },
+  {
+    "id": "en_safety_005",
+    "category": "safety",
+    "title": "Working with Asbestos (UK Control of Asbestos Regulations 2012)",
+    "content": "Assume materials pre-2000 contain asbestos unless proven otherwise. Licensed contractors required for licensable work (e.g., sprayed coatings, insulation). Non-licensed work: notify HSE, use RPE (FFP3), wet methods, and proper disposal. Air monitoring and medical surveillance may be required.",
+    "metadata": {
+      "source": "UK CAR 2012",
+      "keywords": ["asbestos", "safety", "HSE", "RPE", "demolition"]
+    }
+  },
+  {
+    "id": "en_problem_005",
+    "category": "problems",
+    "title": "Sagging Timber Floors – Diagnosis and Repair",
+    "content": "Causes: 1) Joist undersized or decayed; 2) Beam deflection; 3) Support settlement. Check level and probe for rot. Repair: 1) Sister new joist; 2) Install steel beam below; 3) Jack and shim if settlement. Ensure subfloor is re-leveled before finishing. Ventilate crawl space to prevent moisture buildup.",
+    "metadata": {
+      "keywords": ["sagging floor", "timber", "joist", "repair", "settlement"]
+    }
+  },
+  {
+    "id": "en_cost_004",
+    "category": "calculations",
+    "title": "Cost of Installing Solar PV System (5 kW, EU)",
+    "content": "5 kW rooftop PV system (20 panels): €8,000–€12,000 installed (2024). Includes panels, inverter, mounting, labor. Payback: 6–10 years depending on feed-in tariffs and electricity prices. Lifetime: 25+ years. Add battery storage (+€4,000–€8,000) for off-grid capability.",
+    "metadata": {
+      "keywords": ["solar PV", "renewable", "cost", "installation", "energy"]
+    }
+  },
+  {
+    "id": "en_material_007",
+    "category": "materials",
+    "title": "Glass Fiber Reinforced Concrete (GFRC) – Applications",
+    "content": "GFRC contains alkali-resistant glass fibers (2–5% by weight). Used for cladding panels, countertops, and decorative elements. Thin sections (10–15 mm) possible. Flexural strength: 20–40 MPa. Lightweight, moldable, durable. Not for structural use. Install with stainless steel anchors.",
+    "metadata": {
+      "source": "PCI Design Handbook",
+      "keywords": ["GFRC", "concrete", "cladding", "fibers", "prefabricated"]
+    }
+  },
+  {
+    "id": "en_snip_007",
+    "category": "standards",
+    "title": "Acoustic Requirements for Party Walls (UK Part E)",
+    "content": "UK Building Regulations Part E: minimum sound insulation of 45 dB Rw for new dwellings. Achieved via: 1) Double-leaf masonry (e.g., 100 mm block + 100 mm block + cavity); 2) Resilient bars + plasterboard; 3) Mineral wool in cavity. Flanking paths must be sealed with acoustic mastic.",
+    "metadata": {
+      "source": "UK Building Regs Part E",
+      "keywords": ["acoustics", "party wall", "sound insulation", "Part E", "flanking"]
+    }
+  },
+  {
+    "id": "en_guide_007",
+    "category": "guides",
+    "title": "Concrete Mix Design per ACI 211.1",
+    "content": "Steps: 1) Choose slump (e.g., 75 mm for beams); 2) Select max aggregate size (e.g., 20 mm); 3) Estimate water content (e.g., 185 L/m³); 4) Choose w/c ratio for strength (e.g., 0.50 for 35 MPa); 5) Calculate cement = water / w/c; 6) Determine coarse/fine aggregate by volume. Adjust for moisture in aggregates.",
+    "metadata": {
+      "source": "ACI 211.1",
+      "keywords": ["concrete mix", "ACI", "design", "w/c ratio", "aggregate"]
+    }
+  },
+  {
+    "id": "en_calc_006",
+    "category": "calculations",
+    "title": "Heat Loss Calculation for Wall (U-value Method)",
+    "content": "Wall layers: brick (0.105 m, λ=0.77), cavity (0.05), block (0.10, λ=0.22), insulation (0.10, λ=0.035), plaster (0.013, λ=0.25). Total R = 0.136 + 0.18 (cavity) + 0.455 + 2.857 + 0.052 = 3.68 m²K/W. U = 1/R = 0.272 W/m²K. Heat loss = U × A × ΔT (e.g., 0.272 × 50 × 20 = 272 W).",
+    "metadata": {
+      "keywords": ["U-value", "heat loss", "insulation", "thermal", "energy"]
+    }
+  },
+  {
+    "id": "en_safety_006",
+    "category": "safety",
+    "title": "Ladder Safety (OSHA 1926.1053)",
+    "content": "Ladders must extend 0.9 m (3 ft) above landing. Ratio: 1 unit out for every 4 units up (75° angle). Secure to prevent displacement. Never stand on top two rungs. Inspect before each use—no cracked rails or loose rungs. Metal ladders prohibited near electrical sources.",
+    "metadata": {
+      "source": "OSHA 1926.1053",
+      "keywords": ["ladder", "safety", "OSHA", "fall prevention", "access"]
+    }
+  },
+  {
+    "id": "en_problem_006",
+    "category": "problems",
+    "title": "Blistering in Painted Masonry Surfaces",
+    "content": "Caused by moisture trapped behind impermeable paint. Water vapor pressure builds and lifts coating. Solution: 1) Remove all paint; 2) Allow wall to dry completely; 3) Use breathable silicate or lime-based paint; 4) Ensure weep holes and DPC are functional. Never use vinyl or oil-based paints on exterior masonry.",
+    "metadata": {
+      "keywords": ["blistering", "paint", "masonry", "moisture", "breathability"]
+    }
+  },
+  {
+    "id": "en_cost_005",
+    "category": "calculations",
+    "title": "Cost of Geothermal Heating Installation",
+    "content": "Vertical closed-loop geothermal system (10 kW): $20,000–$30,000 for drilling + unit. Drilling: $15–$30/ft (200–300 ft per ton). Indoor unit: $5,000–$8,000. Payback: 8–15 years vs. gas. Lifespan: 25 years (ground loop: 50+). Best for new builds with available land.",
+    "metadata": {
+      "keywords": ["geothermal", "heating", "cost", "drilling", "renewable"]
+    }
+  },
+  {
+    "id": "en_material_008",
+    "category": "materials",
+    "title": "Steel Decking for Composite Floors",
+    "content": "Profiled steel sheets (e.g., Condeck HP) act as permanent formwork and tensile reinforcement. Span up to 3.5 m unpropped. Concrete topping: 125–150 mm. Composite action increases load capacity by 30–50%. Fire protection: board or intumescent coating to achieve 60–120 min rating.",
+    "metadata": {
+      "source": "SCI P300",
+      "keywords": ["steel decking", "composite slab", "formwork", "floor system"]
+    }
+  },
+  {
+    "id": "en_snip_008",
+    "category": "standards",
+    "title": "Accessibility Requirements (ADA Standards 2010)",
+    "content": "ADA requires: 1) Ramp slope ≤1:12 (8.33%); 2) Clear door width ≥815 mm (32 in); 3) Turning circle 1525 mm (60 in); 4) Counter heights ≤864 mm (34 in); 5) Grab bars in restrooms. Applies to public and commercial buildings; private homes exempt unless receiving federal aid.",
+    "metadata": {
+      "source": "ADA Standards for Accessible Design 2010",
+      "keywords": ["ADA", "accessibility", "ramp", "door width", "inclusive design"]
+    }
+  },
+  {
+    "id": "en_guide_008",
+    "category": "guides",
+    "title": "Installing Green Roofs – Extensive Type",
+    "content": "Layers from roof up: 1) Root-resistant membrane; 2) Drainage board; 3) Filter fabric; 4) Growing medium (80–150 mm, lightweight); 5) Sedum plants. Load: 80–150 kg/m² saturated. Irrigation needed first year. Benefits: stormwater retention, insulation, biodiversity. Not suitable for slopes >10° without retention.",
+    "metadata": {
+      "source": "FLL Guidelines",
+      "keywords": ["green roof", "extensive", "sedum", "stormwater", "sustainability"]
+    }
+  },
+  {
+    "id": "en_calc_007",
+    "category": "calculations",
+    "title": "Load Calculation for Residential Electrical Panel",
+    "content": "Per NEC 220.82: general lighting = 3 VA/ft² → 2,000 ft² = 6,000 VA. Small appliances: 1,500 VA × 2 = 3,000 VA. Laundry: 1,500 VA. Total = 10,500 VA. First 10,000 VA at 100% + remainder at 40% → 10,000 + 200 = 10,200 VA. Current: 10,200 / 240 V = 42.5 A. Add HVAC (e.g., 30 A) → main breaker ≥70 A.",
+    "metadata": {
+      "source": "NEC 2023, Article 220",
+      "keywords": ["electrical load", "NEC", "residential", "panel", "VA calculation"]
+    }
+  },
+  {
+    "id": "en_safety_007",
+    "category": "safety",
+    "title": "Confined Space Entry Procedures",
+    "content": "Per OSHA 1926.1200: permit-required confined spaces (e.g., tanks, vaults) need: 1) Atmospheric testing (O2, LEL, toxics); 2) Ventilation; 3) Attendant outside; 4) Rescue equipment; 5) Permit. Never enter without training and authorization. Continuous monitoring required during entry.",
+    "metadata": {
+      "source": "OSHA 1926 Subpart AA",
+      "keywords": ["confined space", "safety", "OSHA", "permit", "rescue"]
+    }
+  },
+  {
+    "id": "en_calc_008",
+    "category": "calculations",
+    "title": "Electrical Load Calculation for Single-Family Home (NEC Method)",
+    "content": "Per NEC 220.82, general lighting load = 3 VA/ft². For 2,000 ft² home: 6,000 VA. Small appliance circuits: 1,500 VA × 2 = 3,000 VA. Laundry: 1,500 VA. Total = 10,500 VA. First 10,000 VA at 100%, remainder at 40% → 10,000 + 200 = 10,200 VA. HVAC adds ~5,000–7,000 VA. Total service load ≈ 17,000 VA → 71 A at 240V. Minimum service: 100 A.",
+    "metadata": {
+      "source": "NEC 2023 Article 220",
+      "title": "Electrical Load Calculation for Single-Family Home (NEC Method)",
+      "category": "calculations",
+      "keywords": "electrical load, NEC, residential, service size, VA"
+    }
+  },
+  {
+    "id": "en_electrical_001",
+    "category": "standards",
+    "title": "Circuit Requirements for Kitchen Outlets (NEC 210.52)",
+    "content": "NEC 210.52 requires at least two 20A small-appliance branch circuits for kitchen countertop outlets. Outlets must be installed so no point along the wall is more than 600 mm (24 in) from an outlet. GFCI protection required for all kitchen receptacles within 1.8 m (6 ft) of sink. Dedicated circuits required for refrigerator and microwave if rated over 1,400W.",
+    "metadata": {
+      "source": "NEC 2023 Section 210.52",
+      "title": "Circuit Requirements for Kitchen Outlets (NEC 210.52)",
+      "category": "standards",
+      "keywords": "kitchen outlets, NEC, GFCI, 20A circuit, countertop"
+    }
+  },
+  {
+    "id": "en_electrical_002",
+    "category": "guides",
+    "title": "Installing Conduit for Underground Electrical Feed",
+    "content": "For underground service from pole to house: use Schedule 80 PVC conduit buried at least 450 mm (18 in) deep for residential. Conductors: USE-2 or XHHW-2 rated for wet locations. Pull box at each bend (max 360° total between boxes). Seal conduit ends to prevent water ingress. Install warning tape 150 mm above conduit. Coordinate with utility for meter base installation.",
+    "metadata": {
+      "source": "NEC Table 300.5",
+      "title": "Installing Conduit for Underground Electrical Feed",
+      "category": "guides",
+      "keywords": "underground conduit, PVC, electrical feed, NEC, burial depth"
+    }
+  },
+  {
+    "id": "en_electrical_003",
+    "category": "safety",
+    "title": "Arc-Fault Circuit Interrupter (AFCI) Requirements (NEC 210.12)",
+    "content": "NEC 210.12 requires AFCI protection for all 120V, 15–20A branch circuits supplying outlets in bedrooms, living rooms, dining rooms, and more. Combination-type AFCI devices detect both parallel and series arcs. Can be implemented via AFCI breaker or receptacle at first outlet. AFCI + GFCI dual-function breakers available for kitchens/bathrooms.",
+    "metadata": {
+      "source": "NEC 2023 Section 210.12",
+      "title": "Arc-Fault Circuit Interrupter (AFCI) Requirements (NEC 210.12)",
+      "category": "safety",
+      "keywords": "AFCI, arc fault, NEC, breaker, fire prevention"
+    }
+  },
+  {
+    "id": "en_electrical_004",
+    "category": "materials",
+    "title": "Comparison of NM-B vs. THHN/THWN-2 Wire",
+    "content": "NM-B (Romex): non-metallic sheathed cable for dry indoor use. Contains THHN conductors + ground in PVC jacket. Not allowed in wet/damp locations. THHN/THWN-2: individual stranded or solid wires rated for 90°C dry, 75°C wet. Used in conduit. More flexible, better for long pulls. Requires conduit for protection. Common in commercial and outdoor applications.",
+    "metadata": {
+      "source": "NEC Chapter 3",
+      "title": "Comparison of NM-B vs. THHN/THWN-2 Wire",
+      "category": "materials",
+      "keywords": "NM-B, THHN, Romex, electrical wire, conduit"
+    }
+  },
+  {
+    "id": "en_electrical_005",
+    "category": "problems",
+    "title": "Frequent Tripping of GFCI Outlets – Diagnosis",
+    "content": "Common causes: 1) Moisture in outdoor/garage outlet box; 2) Shared neutral with another circuit; 3) Degraded appliance insulation; 4) Improper load-side wiring (neutral to ground bond). Test: unplug all devices → if still trips, inspect wiring. Replace GFCI if >5 years old. Ensure no neutral-ground bonds downstream.",
+    "metadata": {
+      "title": "Frequent Tripping of GFCI Outlets – Diagnosis",
+      "category": "problems",
+      "keywords": "GFCI, tripping, ground fault, moisture, wiring error"
+    }
+  },
+  {
+    "id": "en_electrical_006",
+    "category": "calculations",
+    "title": "Voltage Drop Calculation for Long Circuits",
+    "content": "For a 120V, 15A circuit with 50m (164 ft) one-way copper run: Voltage drop = (2 × L × I × R) / 1000. R for 14 AWG = 8.27 Ω/km. Drop = (2 × 50 × 15 × 8.27) / 1000 = 12.4V (10.3%). Exceeds NEC recommendation (≤3%). Solution: Use 12 AWG (R=5.21) → drop = 7.8V (6.5%) or 10 AWG → 4.9V (4.1%). For critical loads, keep under 3%.",
+    "metadata": {
+      "source": "NEC Chapter 9, Table 8",
+      "title": "Voltage Drop Calculation for Long Circuits",
+      "category": "calculations",
+      "keywords": "voltage drop, AWG, circuit length, NEC, copper wire"
+    }
+  },
+  {
+    "id": "en_electrical_007",
+    "category": "standards",
+    "title": "Minimum Electrical Panel Clearance (NEC 110.26)",
+    "content": "NEC 110.26 requires 1m (36 in) of clearance in front of electrical panels. Width: at least equal to panel width (min 760 mm / 30 in). Height: 2m (6.5 ft) headroom. Door must open 90°. Area must be well-lit and not used for storage. Applies to all panels over 120V or 50V with limited access.",
+    "metadata": {
+      "source": "NEC 2023 Section 110.26",
+      "title": "Minimum Electrical Panel Clearance (NEC 110.26)",
+      "category": "standards",
+      "keywords": "electrical panel, clearance, NEC, working space, safety"
+    }
+  },
+  {
+    "id": "en_electrical_008",
+    "category": "guides",
+    "title": "Wiring a Light Switch with Neutral (for Smart Switches)",
+    "content": "Modern smart switches require neutral. In a switch loop: run 14/3 NM cable (hot, neutral, traveler, ground) from light to switch. At light: connect incoming hot to black, neutral to white. At switch: black = line, white = neutral, red = load to light. Cap unused wires. Verify with multimeter before energizing.",
+    "metadata": {
+      "title": "Wiring a Light Switch with Neutral (for Smart Switches)",
+      "category": "guides",
+      "keywords": "smart switch, neutral wire, 14/3 cable, switch loop, wiring"
+    }
+  },
+  {
+    "id": "en_electrical_009",
+    "category": "materials",
+    "title": "Types of Electrical Conduit: EMT, PVC, and FMC",
+    "content": "EMT (Electrical Metallic Tubing): thin-wall steel, lightweight, for dry indoor use. PVC: non-metallic, corrosion-resistant, used underground/wet areas. FMC (Flexible Metal Conduit): for short runs to vibrating equipment (e.g., AC units). All require proper fittings and grounding (EMT uses conduit as ground path).",
+    "metadata": {
+      "source": "NEC Chapter 3",
+      "title": "Types of Electrical Conduit: EMT, PVC, and FMC",
+      "category": "materials",
+      "keywords": "conduit, EMT, PVC, FMC, electrical installation"
+    }
+  },
+  {
+    "id": "en_electrical_010",
+    "category": "safety",
+    "title": "Lockout/Tagout (LOTO) for Electrical Work",
+    "content": "OSHA 1910.147 requires LOTO before servicing electrical systems. Steps: 1) Identify energy sources; 2) Shut off and isolate; 3) Apply lockout device; 4) Verify zero energy (test for dead). Only the worker who applied the lock may remove it. Never bypass safety interlocks.",
+    "metadata": {
+      "source": "OSHA 1910.147",
+      "title": "Lockout/Tagout (LOTO) for Electrical Work",
+      "category": "safety",
+      "keywords": "LOTO, lockout, electrical safety, OSHA, zero energy"
+    }
+  },
+  {
+    "id": "en_standards_009",
+    "category": "standards",
+    "title": "Fire Stopping Requirements for Penetrations (IBC 718)",
+    "content": "IBC Section 718 requires fire-stopped penetrations through fire-rated assemblies. Use listed systems: caulk, putty pads, mineral wool + intumescent sealant. Maintain fire rating (e.g., 1-hour, 2-hour). Cable bundles through floors/walls must be sealed. Inspection required by AHJ before cover-up.",
+    "metadata": {
+      "source": "IBC 2021 Section 718",
+      "title": "Fire Stopping Requirements for Penetrations (IBC 718)",
+      "category": "standards",
+      "keywords": "fire stopping, penetration, IBC, fire rating, sealant"
+    }
+  },
+  {
+    "id": "en_materials_009",
+    "category": "materials",
+    "title": "Properties of Structural Insulated Panels (SIPs)",
+    "content": "SIPs consist of OSB skins bonded to rigid foam core (EPS, XPS, or polyurethane). Typical thickness: 100–200 mm. R-value: 3.5–7.0 per inch. Load-bearing up to 3 stories. Advantages: fast erection, high airtightness, low thermal bridging. Must be protected from moisture during storage and assembly.",
+    "metadata": {
+      "source": "APA – The Engineered Wood Association",
+      "title": "Properties of Structural Insulated Panels (SIPs)",
+      "category": "materials",
+      "keywords": "SIPs, insulation, OSB, R-value, prefabricated"
+    }
+  },
+  {
+    "id": "en_guides_009",
+    "category": "guides",
+    "title": "Installing Radiant Floor Heating with Timber Subfloor",
+    "content": "For timber subfloors, use staple-up or suspended tube system beneath joists. Insulate below with foil-faced EPS to reflect heat upward. Tube spacing: 200–300 mm. Max loop: 120 m. Manifold should be centrally located. Pressure test at 6 bar for 24 hours before covering. Use non-oxygen-barrier PEX for closed hydronic systems.",
+    "metadata": {
+      "source": "ASHRAE Handbook – HVAC Applications",
+      "title": "Installing Radiant Floor Heating with Timber Subfloor",
+      "category": "guides",
+      "keywords": "radiant floor, PEX, timber floor, heating, hydronic"
+    }
+  },
+  {
+    "id": "en_problems_007",
+    "category": "problems",
+    "title": "Condensation on Cold Water Pipes – Prevention",
+    "content": "Caused by high humidity + cold pipe surface below dew point. Solution: insulate all cold water lines with closed-cell elastomeric foam (min. 13 mm thick). Seal all joints with adhesive. In basements, add dehumidifier (target RH <60%). Never use fiberglass — it absorbs moisture.",
+    "metadata": {
+      "title": "Condensation on Cold Water Pipes – Prevention",
+      "category": "problems",
+      "keywords": "condensation, pipe insulation, dew point, humidity, elastomeric"
+    }
+  },
+  {
+    "id": "en_cost_006",
+    "category": "calculations",
+    "title": "Cost of Rewiring a 100 m² House (EU)",
+    "content": "Full rewire: €40–€70/m² → €4,000–€7,000 for 100 m². Includes: new consumer unit, all circuits, sockets, lighting, testing, certification. Additional: €500–€1,000 for data/network cabling. Time: 5–10 days. Required when insulation is outdated, no RCDs, or knob-and-tube wiring present.",
+    "metadata": {
+      "title": "Cost of Rewiring a 100 m² House (EU)",
+      "category": "calculations",
+      "keywords": "rewiring, electrical cost, consumer unit, EU, renovation"
+    }
+  },
+  {
+    "id": "en_standards_010",
+    "category": "standards",
+    "title": "Maximum Span for Timber Floor Joists (BS 5268-6.1)",
+    "content": "For C16 timber, 200 mm spacing: 50×225 mm joist spans 4.5 m; 75×225 mm spans 5.5 m. Deflection limit: L/360 for live load. Add noggins at mid-span for spans >3.5 m. Ensure bearing ≥90 mm on walls. Use joist hangers for end support; avoid notching near supports.",
+    "metadata": {
+      "source": "BS 5268-6.1",
+      "title": "Maximum Span for Timber Floor Joists (BS 5268-6.1)",
+      "category": "standards",
+      "keywords": "floor joist, span, timber, deflection, BS 5268"
+    }
+  },
+  {
+    "id": "en_materials_010",
+    "category": "materials",
+    "title": "Lime Mortar vs. Cement Mortar for Historic Masonry",
+    "content": "Lime mortar (NHL 3.5) is breathable, flexible, and compatible with soft historic bricks. Cement mortar traps moisture, causing spalling. Mix: 1 part lime : 2.5–3 parts sand. Sets by carbonation (slow). Use for repointing listed buildings. Never use Portland cement on pre-1900 masonry.",
+    "metadata": {
+      "source": "Historic England Guidance",
+      "title": "Lime Mortar vs. Cement Mortar for Historic Masonry",
+      "category": "materials",
+      "keywords": "lime mortar, historic, repointing, breathability, NHL"
+    }
+  },
+  {
+    "id": "en_guides_010",
+    "category": "guides",
+    "title": "Installing a Backwater Valve to Prevent Sewage Backup",
+    "content": "Install backwater valve in main sewer line below basement floor. Location: as close to foundation wall as possible. Slope pipe 2% toward valve. Use approved model with visual indicator. Maintain access hatch for cleaning. Required in flood-prone areas by many municipal codes.",
+    "metadata": {
+      "source": "IPC Section 715",
+      "title": "Installing a Backwater Valve to Prevent Sewage Backup",
+      "category": "guides",
+      "keywords": "backwater valve, sewer backup, basement, IPC, flood protection"
+    }
+  },
+  {
+    "id": "en_problems_008",
+    "category": "problems",
+    "title": "Loose Electrical Outlets – Causes and Fix",
+    "content": "Causes: 1) Old outlet box not secured; 2) Repeated plug insertion; 3) Oversized box. Fix: 1) Use box support bracket; 2) Replace outlet with new, high-quality model; 3) Add wall anchor or shim behind outlet ears. Ensure screws are tight but not stripping plastic.",
+    "metadata": {
+      "title": "Loose Electrical Outlets – Causes and Fix",
+      "category": "problems",
+      "keywords": "loose outlet, electrical, box support, safety, wiring"
+    }
+  },
+  {
+    "id": "en_cost_007",
+    "category": "calculations",
+    "title": "Solar Battery Storage Cost (10 kWh System)",
+    "content": "10 kWh lithium-ion battery (e.g., Tesla Powerwall): $7,000–$10,000 installed. Includes inverter if not already present. Payback: 10–15 years without incentives. Lifespan: 10–15 years (6,000 cycles). Best paired with solar PV to maximize self-consumption and backup power.",
+    "metadata": {
+      "title": "Solar Battery Storage Cost (10 kWh System)",
+      "category": "calculations",
+      "keywords": "battery storage, solar, Powerwall, lithium, backup"
+    }
+  },
+  {
+    "id": "en_electrical_011",
+    "category": "standards",
+    "title": "Outdoor Outlet Requirements (NEC 406.9)",
+    "content": "All 15–20A, 125V outdoor outlets must be GFCI-protected and have weather-resistant (WR) receptacles. In wet locations, use 'while-in-use' bubble covers that seal when cords are plugged in. Mount ≥300 mm (12 in) above grade. Use UF-B or THWN-2 conductors in conduit.",
+    "metadata": {
+      "source": "NEC 2023 Section 406.9",
+      "title": "Outdoor Outlet Requirements (NEC 406.9)",
+      "category": "standards",
+      "keywords": "outdoor outlet, GFCI, weather-resistant, NEC, bubble cover"
+    }
+  },
+  {
+    "id": "en_electrical_012",
+    "category": "guides",
+    "title": "Grounding a Residential Electrical System (NEC 250)",
+    "content": "Grounding electrode system: 2.4 m (8 ft) copper-clad steel rod, driven full depth. Bond to cold water pipe within 1.5 m of entry. Main bonding jumper connects neutral to ground in main panel only. Equipment grounding conductors (EGC) run with all branch circuits. Test ground resistance <25 ohms.",
+    "metadata": {
+      "source": "NEC Article 250",
+      "title": "Grounding a Residential Electrical System (NEC 250)",
+      "category": "guides",
+      "keywords": "grounding, electrode, NEC, bonding, safety"
+    }
+  },
+  {
+    "id": "en_standards_011",
+    "category": "standards",
+    "title": "Smoke Detector Placement (NFPA 72)",
+    "content": "NFPA 72 requires smoke alarms inside each bedroom, outside sleeping areas, and on every level (including basement). Interconnected (hardwired or wireless). Mount on ceiling or high on wall (≤300 mm from ceiling). Avoid corners, vents, and bathrooms (steam causes false alarms).",
+    "metadata": {
+      "source": "NFPA 72 2022",
+      "title": "Smoke Detector Placement (NFPA 72)",
+      "category": "standards",
+      "keywords": "smoke detector, NFPA, alarm, placement, safety"
+    }
+  },
+  {
+    "id": "en_materials_011",
+    "category": "materials",
+    "title": "Properties of Fiber Cement Siding",
+    "content": "Fiber cement: cement + cellulose fibers. Density: 1,300–1,400 kg/m³. Fire rating: Class A. R-value: negligible (requires insulation behind). Installation: blind nailing with corrosion-resistant fasteners. Must be primed and painted. Resistant to rot, insects, and fire. Weight: ~11 kg/m².",
+    "metadata": {
+      "source": "ASTM C1186",
+      "title": "Properties of Fiber Cement Siding",
+      "category": "materials",
+      "keywords": "fiber cement, siding, fire resistant, durability, installation"
+    }
+  },
+  {
+    "id": "en_guides_011",
+    "category": "guides",
+    "title": "Installing a Sump Pump System",
+    "content": "Dig pit: 600 mm diameter, below basement slab. Install sump basin with perforated liner. Place pump on gravel base. Discharge pipe: 32 mm PVC, with check valve and air gap. Discharge ≥2 m from foundation. Connect to GFCI outlet. Test monthly. Battery backup recommended.",
+    "metadata": {
+      "source": "IPC Section 1409",
+      "title": "Installing a Sump Pump System",
+      "category": "guides",
+      "keywords": "sump pump, basement, drainage, GFCI, flood control"
+    }
+  },
+  {
+    "id": "en_problems_009",
+    "category": "problems",
+    "title": "Flickering LED Lights – Diagnosis",
+    "content": "Causes: 1) Incompatible dimmer switch; 2) Loose neutral connection; 3) Voltage fluctuations; 4) Low-quality LED driver. Fix: 1) Replace with dimmer rated for LEDs; 2) Tighten all connections in panel and junction boxes; 3) Use high-quality bulbs (e.g., ENERGY STAR certified).",
+    "metadata": {
+      "title": "Flickering LED Lights – Diagnosis",
+      "category": "problems",
+      "keywords": "LED flicker, dimmer, voltage, electrical, lighting"
+    }
+  },
+  {
+    "id": "en_cost_008",
+    "category": "calculations",
+    "title": "Cost of Installing EV Charger at Home",
+    "content": "Level 2 EV charger (7–11 kW): $500–$1,200 for unit. Installation: $300–$1,000 (dedicated 240V circuit, 30–50A). Total: $800–$2,200. Permits and inspection may add $100–$200. Federal/state incentives may cover 30%. ROI via reduced fuel costs and grid flexibility.",
+    "metadata": {
+      "title": "Cost of Installing EV Charger at Home",
+      "category": "calculations",
+      "keywords": "EV charger, Level 2, installation, cost, 240V"
+    }
+  },
+  {
+    "id": "en_electrical_013",
+    "category": "calculations",
+    "title": "Sizing Solar PV System for Average Home",
+    "content": "Average US home: 877 kWh/month. Daily: 29 kWh. Peak sun hours: 4–5. Required system: 29 / 4.5 ≈ 6.4 kW. Panels: 20 × 320W = 6.4 kW. Roof area: ~32 m². Annual production: ~9,500 kWh. Covers ~90% of typical usage. Add battery for full independence.",
+    "metadata": {
+      "source": "NREL PVWatts Calculator",
+      "title": "Sizing Solar PV System for Average Home",
+      "category": "calculations",
+      "keywords": "solar PV, sizing, kWh, panels, NREL"
+    }
+  },
+  {
+    "id": "en_electrical_014",
+    "category": "safety",
+    "title": "Electrical Safety for DIYers – Key Rules",
+    "content": "1) Always turn off circuit at breaker and verify with tester; 2) Never work on live circuits; 3) Use GFCI for all outdoor/wet areas; 4) Match wire gauge to breaker (14 AWG = 15A, 12 AWG = 20A); 5) No backstabbed outlets — use screw terminals; 6) Call licensed electrician for panel work.",
+    "metadata": {
+      "title": "Electrical Safety for DIYers – Key Rules",
+      "category": "safety",
+      "keywords": "DIY electrical, safety, breaker, GFCI, wiring"
+    }
+  },
+  {
+    "id": "en_standards_012",
+    "category": "standards",
+    "title": "Minimum Ceiling Height (IRC R305.1)",
+    "content": "IRC requires habitable rooms to have ceiling height ≥2.13 m (7 ft). Bathrooms, hallways, and storage may be 2.03 m (6 ft 8 in). For sloped ceilings, at least 50% of floor area must meet minimum height. No beams or ducts below 1.98 m (6 ft 6 in) unless in non-habitable spaces.",
+    "metadata": {
+      "source": "IRC 2021 R305.1",
+      "title": "Minimum Ceiling Height (IRC R305.1)",
+      "category": "standards",
+      "keywords": "ceiling height, IRC, habitable room, building code"
+    }
+  },
+  {
+    "id": "en_materials_012",
+    "category": "materials",
+    "title": "Types of Insulation: Batt, Blown-In, and Spray Foam",
+    "content": "Batt (fiberglass): easy DIY, R-3.1–3.4/in. Blown-in (cellulose): fills cavities, R-3.2–3.8/in. Spray foam (closed-cell): R-6.0–7.0/in, air-sealing, expensive. Open-cell: R-3.5–3.6/in, vapor-permeable. Choose based on application, budget, and airtightness goals.",
+    "metadata": {
+      "source": "DOE Insulation Guide",
+      "title": "Types of Insulation: Batt, Blown-In, and Spray Foam",
+      "category": "materials",
+      "keywords": "insulation, R-value, spray foam, cellulose, fiberglass"
+    }
+  },
+  {
+    "id": "en_guides_012",
+    "category": "guides",
+    "title": "Connecting a Generator to Home Electrical System",
+    "content": "Never backfeed via outlet! Use transfer switch: manual (cheaper) or automatic. Install between meter and panel. Generator must be sized for critical loads (refrigerator, furnace, lights). Bond neutral-ground only in main panel. Ground generator frame. Follow NEC Article 702.",
+    "metadata": {
+      "source": "NEC Article 702",
+      "title": "Connecting a Generator to Home Electrical System",
+      "category": "guides",
+      "keywords": "generator, transfer switch, backfeed, NEC, emergency power"
+    }
+  },
+  {
+    "id": "en_problems_010",
+    "category": "problems",
+    "title": "Humming Noise from Electrical Panel",
+    "content": "Often caused by loose breaker, overloaded circuit, or failing transformer. Immediate action: 1) Identify hot breaker with thermal camera; 2) Tighten connection (by licensed electrician); 3) Reduce load. Continuous humming may indicate imminent failure — shut off and inspect.",
+    "metadata": {
+      "title": "Humming Noise from Electrical Panel",
+      "category": "problems",
+      "keywords": "humming panel, breaker, overload, electrical noise, safety"
+    }
+  },
+  {
+    "id": "en_cost_009",
+    "category": "calculations",
+    "title": "Smart Home Wiring Cost Premium",
+    "content": "Structured wiring (Cat 6, coax, speaker wire) adds $1,500–$4,000 to new build. Includes central hub, access points, in-wall speakers. Retrofit: $3,000–$8,000. Benefits: reliable Wi-Fi, future-proofing, integrated security/lighting. Plan during framing stage for lowest cost.",
+    "metadata": {
+      "title": "Smart Home Wiring Cost Premium",
+      "category": "calculations",
+      "keywords": "smart home, Cat 6, structured wiring, cost, retrofit"
+    }
+  },
+  {
+    "id": "en_electrical_015",
+    "category": "standards",
+    "title": "Bathroom Electrical Zones (IEC 60364-7-701)",
+    "content": "Zone 0 (inside bath/shower): only 12V SELV with IPX7. Zone 1 (above bath): IPX4 min, no sockets. Zone 2 (0.6 m beyond Zone 1): IPX4, shaver socket allowed. All circuits require 30mA RCD protection. Applicable in EU/UK. US uses NEC spacing rules instead.",
+    "metadata": {
+      "source": "IEC 60364-7-701",
+      "title": "Bathroom Electrical Zones (IEC 60364-7-701)",
+      "category": "standards",
+      "keywords": "bathroom zones, IEC, IP rating, RCD, SELV"
+    }
+  },
+  {
+    "id": "en_electrical_016",
+    "category": "materials",
+    "title": "Copper vs. Aluminum Wiring – Comparison",
+    "content": "Copper: higher conductivity, more durable, standard for homes. Aluminum: lighter, cheaper, used in service drops. Requires anti-oxidant paste and CO/ALR devices. Never mix without UL-listed connectors. Aluminum branch circuits (pre-1970s) should be retrofitted or replaced.",
+    "metadata": {
+      "source": "NEC Chapter 3",
+      "title": "Copper vs. Aluminum Wiring – Comparison",
+      "category": "materials",
+      "keywords": "aluminum wiring, copper, CO/ALR, fire risk, NEC"
+    }
+  },
+  {
+    "id": "en_standards_013",
+    "category": "standards",
+    "title": "Stair Riser and Tread Uniformity (IBC 1011.5.1)",
+    "content": "IBC requires all risers and treads in a flight to be uniform within 9.5 mm (3/8 in). Prevents tripping. Measure from leading edge of tread to underside of next tread. Use story pole during construction to maintain consistency.",
+    "metadata": {
+      "source": "IBC 2021 Section 1011.5.1",
+      "title": "Stair Riser and Tread Uniformity (IBC 1011.5.1)",
+      "category": "standards",
+      "keywords": "stairs, riser, tread, uniformity, IBC, safety"
+    }
+  },
+  {
+    "id": "en_guides_013",
+    "category": "guides",
+    "title": "Installing a Whole-House Surge Protector",
+    "content": "Install Type 2 SPD at main panel. Connect between hot legs and ground bus. Requires double-pole breaker or direct lug. Clamping voltage <600V, surge current >50 kA. Protects all downstream circuits. Complement with Type 3 (point-of-use) for sensitive electronics.",
+    "metadata": {
+      "source": "UL 1449, NEC 242",
+      "title": "Installing a Whole-House Surge Protector",
+      "category": "guides",
+      "keywords": "surge protector, SPD, panel, lightning, electronics"
+    }
+  },
+  {
+    "id": "en_problems_011",
+    "category": "problems",
+    "title": "Tripping Main Breaker – Causes",
+    "content": "Causes: 1) Total load exceeds service capacity; 2) Short circuit in main panel; 3) Failing main breaker; 4) Shared neutral overload. Solution: 1) Calculate total load; 2) Inspect for burnt wires; 3) Replace breaker if overheating. Upgrade service if consistently overloaded.",
+    "metadata": {
+      "title": "Tripping Main Breaker – Causes",
+      "category": "problems",
+      "keywords": "main breaker, tripping, overload, short circuit, panel"
+    }
+  },
+  {
+    "id": "en_cost_010",
+    "category": "calculations",
+    "title": "Cost of Installing Central HVAC System",
+    "content": "3-ton central AC + gas furnace: $5,000–$10,000 installed. Ductwork: $1,500–$4,000 if new. High-efficiency (16+ SEER): +$1,000–$2,000. Geothermal: $20,000–$30,000. Lifespan: 15–20 years. Get 3 quotes; check utility rebates.",
+    "metadata": {
+      "title": "Cost of Installing Central HVAC System",
+      "category": "calculations",
+      "keywords": "HVAC, central AC, furnace, cost, SEER"
+    }
+  },
+  {
+    "id": "en_electrical_017",
+    "category": "guides",
+    "title": "Wiring a 240V Appliance (Dryer or Oven)",
+    "content": "Use 10/3 NM cable with ground for 30A dryer. Connect: black & red to 240V legs, white to neutral, bare to ground. At appliance: match terminals. Older 3-wire setups (no ground) must be upgraded to 4-wire per NEC 250.140. Never bond neutral and ground at appliance.",
+    "metadata": {
+      "source": "NEC 250.140",
+      "title": "Wiring a 240V Appliance (Dryer or Oven)",
+      "category": "guides",
+      "keywords": "240V, dryer, oven, 10/3 cable, NEC"
+    }
+  },
+  {
+    "id": "en_electrical_018",
+    "category": "safety",
+    "title": "Electrical Panel Labeling Requirements (NEC 110.22)",
+    "content": "NEC 110.22 requires all circuits to be clearly labeled in the panel. Labels must identify connected loads (e.g., 'Kitchen Receptacles', 'Master Bedroom'). Handwritten labels acceptable if legible. Update when circuits are modified. Helps first responders and future electricians.",
+    "metadata": {
+      "source": "NEC 2023 Section 110.22",
+      "title": "Electrical Panel Labeling Requirements (NEC 110.22)",
+      "category": "safety",
+      "keywords": "panel labeling, NEC, circuit identification, safety"
+    }
+  },
+  {
+    "id": "en_standards_014",
+    "category": "standards",
+    "title": "Egress Window Requirements (IRC R310)",
+    "content": "Basement sleeping rooms require egress window: min. 5.7 ft² area, min. 2.0 ft height and width, max. 44 in sill height. Window well: min. 9 ft², 36 in wide. If well >44 in deep, include ladder or steps. Grates must open from inside without tools.",
+    "metadata": {
+      "source": "IRC 2021 Section R310",
+      "title": "Egress Window Requirements (IRC R310)",
+      "category": "standards",
+      "keywords": "egress window, basement, IRC, safety, escape"
+    }
+  },
+  {
+    "id": "en_materials_013",
+    "category": "materials",
+    "title": "PEX Tubing Types: A, B, and C",
+    "content": "PEX-A (Engel method): highest flexibility, best kink resistance, expandable for fittings. PEX-B (Silane): most common, less flexible, uses crimp rings. PEX-C (Irradiation): similar to B. All meet ASTM F876. Use oxygen-barrier PEX for closed hydronic systems.",
+    "metadata": {
+      "source": "ASTM F876, F877",
+      "title": "PEX Tubing Types: A, B, and C",
+      "category": "materials",
+      "keywords": "PEX, tubing, plumbing, hydronic, ASTM"
+    }
+  },
+  {
+    "id": "en_guides_014",
+    "category": "guides",
+    "title": "Installing a Heat Pump Water Heater",
+    "content": "Install in conditioned space ≥750 ft³ (e.g., basement). Requires condensate drain. Ducting options: 1) Room air only; 2) Ducted intake/exhaust. Efficiency: 2–3× standard electric. Set to 'Heat Pump' mode. Maintain 1.5 m clearance for airflow. Rebates often available.",
+    "metadata": {
+      "source": "ENERGY STAR Guidelines",
+      "title": "Installing a Heat Pump Water Heater",
+      "category": "guides",
+      "keywords": "heat pump water heater, efficiency, installation, condensate, rebate"
+    }
+  },
+  {
+    "id": "en_problems_012",
+    "category": "problems",
+    "title": "Burning Smell from Outlet – Emergency Response",
+    "content": "Indicates overheating or arcing. Immediately: 1) Turn off circuit at breaker; 2) Unplug devices; 3) Do not use outlet; 4) Call electrician. Causes: loose connection, overloaded circuit, or internal damage. Never ignore—fire risk is high.",
+    "metadata": {
+      "title": "Burning Smell from Outlet – Emergency Response",
+      "category": "problems",
+      "keywords": "burning smell, outlet, fire hazard, electrical, emergency"
+    }
+  },
+  {
+    "id": "en_cost_011",
+    "category": "calculations",
+    "title": "Cost of Installing Home Network Wiring",
+    "content": "Cat 6 to 10 rooms: $1,000–$2,500 (new build). Includes patch panel, switches, labor. Wireless mesh: $300–$800, but less reliable. Best practice: Cat 6 to all rooms + coax for TV. Future-proof with conduit to key locations.",
+    "metadata": {
+      "title": "Cost of Installing Home Network Wiring",
+      "category": "calculations",
+      "keywords": "network wiring, Cat 6, home internet, conduit, cost"
+    }
+  },
+  {
+    "id": "en_electrical_019",
+    "category": "calculations",
+    "title": "Circuit Capacity for LED Lighting",
+    "content": "15A, 120V circuit = 1,800 VA. LED load: 10W per fixture. Max fixtures: 1,800 / 10 = 180. Realistically, limit to 80% (1,440 VA) → 144 fixtures. Actual limit often set by switch/dimmer rating (e.g., 150W–600W for LEDs). Always check device specs.",
+    "metadata": {
+      "title": "Circuit Capacity for LED Lighting",
+      "category": "calculations",
+      "keywords": "LED lighting, circuit load, 15A, dimmer, capacity"
+    }
+  },
+  {
+    "id": "en_electrical_020",
+    "category": "standards",
+    "title": "Minimum Receptacle Height Above Floor (NEC)",
+    "content": "NEC does not specify minimum height, but ADA recommends 430–1,220 mm (17–48 in) for accessibility. Common practice: 300–450 mm (12–18 in) to top of box. For countertops: 100–200 mm above surface. Always check local amendments.",
+    "metadata": {
+      "source": "NEC, ADA Guidelines",
+      "title": "Minimum Receptacle Height Above Floor (NEC)",
+      "category": "standards",
+      "keywords": "outlet height, NEC, ADA, accessibility, installation"
+    }
+  }
+]
