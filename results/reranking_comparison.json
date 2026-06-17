@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "precision_at_3": 0.18333333333333335,
+    "mrr": 0.4666666666666666
+  },
+  "enhanced_reranking": {
+    "precision_at_3": 0.16666666666666669,
+    "mrr": 0.4166666666666667
+  },
+  "improvements": {
+    "precision_at_3_absolute": -0.016666666666666663,
+    "precision_at_3_percent": -9.090909090909088,
+    "mrr_absolute": -0.04999999999999993,
+    "mrr_percent": -10.714285714285701
+  },
+  "target_achieved": false
+}

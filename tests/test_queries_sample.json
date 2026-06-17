@@ -1,0 +1,47 @@
+[
+  {
+    "id": "Q1",
+    "query": "Explain Minimum Thickness of Load-Bearing Masonry Walls",
+    "category": "standards",
+    "relevant_docs": [
+      "en_snip_001"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q2",
+    "query": "Explain Frost Depth and Foundation Design in Cold Climates",
+    "category": "standards",
+    "relevant_docs": [
+      "en_snip_002"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q3",
+    "query": "Explain Concrete Grade C25/30 – Properties and Mix Design",
+    "category": "materials",
+    "relevant_docs": [
+      "en_material_001"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q4",
+    "query": "Explain Structural Steel S355 – Mechanical Properties",
+    "category": "materials",
+    "relevant_docs": [
+      "en_material_002"
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "Q5",
+    "query": "Explain Concrete Volume and Rebar Estimate for Slab",
+    "category": "calculations",
+    "relevant_docs": [
+      "en_calc_001"
+    ],
+    "difficulty": "easy"
+  }
+]

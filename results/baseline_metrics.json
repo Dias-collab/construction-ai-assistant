@@ -1,0 +1,2285 @@
+{
+  "timestamp": "2026-01-03T14:37:45.361615",
+  "num_queries": 84,
+  "aggregated_metrics": {
+    "overall": {
+      "precision_at_1": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "count": 84
+      },
+      "precision_at_3": {
+        "mean": 0.3333333333333333,
+        "min": 0.3333333333333333,
+        "max": 0.3333333333333333,
+        "count": 84
+      },
+      "precision_at_5": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2,
+        "count": 84
+      },
+      "recall_at_3": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "count": 84
+      },
+      "recall_at_5": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "count": 84
+      },
+      "reciprocal_rank": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "count": 84
+      },
+      "ndcg_at_3": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "count": 84
+      },
+      "ndcg_at_5": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0,
+        "count": 84
+      },
+      "avg_retrieval_time_ms": {
+        "mean": 2.7530448777335033,
+        "min": 1.0001659393310547,
+        "max": 63.48609924316406
+      }
+    },
+    "by_category": {
+      "standards": {
+        "precision_at_1": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "precision_at_3": {
+          "mean": 0.3333333333333333,
+          "count": 15
+        },
+        "precision_at_5": {
+          "mean": 0.2,
+          "count": 15
+        },
+        "recall_at_3": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "recall_at_5": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "reciprocal_rank": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "ndcg_at_3": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "ndcg_at_5": {
+          "mean": 1.0,
+          "count": 15
+        }
+      },
+      "materials": {
+        "precision_at_1": {
+          "mean": 1.0,
+          "count": 14
+        },
+        "precision_at_3": {
+          "mean": 0.3333333333333333,
+          "count": 14
+        },
+        "precision_at_5": {
+          "mean": 0.2,
+          "count": 14
+        },
+        "recall_at_3": {
+          "mean": 1.0,
+          "count": 14
+        },
+        "recall_at_5": {
+          "mean": 1.0,
+          "count": 14
+        },
+        "reciprocal_rank": {
+          "mean": 1.0,
+          "count": 14
+        },
+        "ndcg_at_3": {
+          "mean": 1.0,
+          "count": 14
+        },
+        "ndcg_at_5": {
+          "mean": 1.0,
+          "count": 14
+        }
+      },
+      "calculations": {
+        "precision_at_1": {
+          "mean": 1.0,
+          "count": 19
+        },
+        "precision_at_3": {
+          "mean": 0.3333333333333333,
+          "count": 19
+        },
+        "precision_at_5": {
+          "mean": 0.2,
+          "count": 19
+        },
+        "recall_at_3": {
+          "mean": 1.0,
+          "count": 19
+        },
+        "recall_at_5": {
+          "mean": 1.0,
+          "count": 19
+        },
+        "reciprocal_rank": {
+          "mean": 1.0,
+          "count": 19
+        },
+        "ndcg_at_3": {
+          "mean": 1.0,
+          "count": 19
+        },
+        "ndcg_at_5": {
+          "mean": 1.0,
+          "count": 19
+        }
+      },
+      "guides": {
+        "precision_at_1": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "precision_at_3": {
+          "mean": 0.3333333333333333,
+          "count": 15
+        },
+        "precision_at_5": {
+          "mean": 0.2,
+          "count": 15
+        },
+        "recall_at_3": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "recall_at_5": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "reciprocal_rank": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "ndcg_at_3": {
+          "mean": 1.0,
+          "count": 15
+        },
+        "ndcg_at_5": {
+          "mean": 1.0,
+          "count": 15
+        }
+      },
+      "safety": {
+        "precision_at_1": {
+          "mean": 1.0,
+          "count": 8
+        },
+        "precision_at_3": {
+          "mean": 0.3333333333333333,
+          "count": 8
+        },
+        "precision_at_5": {
+          "mean": 0.2,
+          "count": 8
+        },
+        "recall_at_3": {
+          "mean": 1.0,
+          "count": 8
+        },
+        "recall_at_5": {
+          "mean": 1.0,
+          "count": 8
+        },
+        "reciprocal_rank": {
+          "mean": 1.0,
+          "count": 8
+        },
+        "ndcg_at_3": {
+          "mean": 1.0,
+          "count": 8
+        },
+        "ndcg_at_5": {
+          "mean": 1.0,
+          "count": 8
+        }
+      },
+      "problems": {
+        "precision_at_1": {
+          "mean": 1.0,
+          "count": 13
+        },
+        "precision_at_3": {
+          "mean": 0.3333333333333333,
+          "count": 13
+        },
+        "precision_at_5": {
+          "mean": 0.2,
+          "count": 13
+        },
+        "recall_at_3": {
+          "mean": 1.0,
+          "count": 13
+        },
+        "recall_at_5": {
+          "mean": 1.0,
+          "count": 13
+        },
+        "reciprocal_rank": {
+          "mean": 1.0,
+          "count": 13
+        },
+        "ndcg_at_3": {
+          "mean": 1.0,
+          "count": 13
+        },
+        "ndcg_at_5": {
+          "mean": 1.0,
+          "count": 13
+        }
+      }
+    }
+  },
+  "per_query_results": [
+    {
+      "query_id": "Q1",
+      "query": "What are the requirements for Minimum Thickness of Load-Bearing Masonry Walls?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_001"
+      ],
+      "retrieved_docs": [
+        "en_snip_001",
+        "en_snip_007",
+        "en_guide_001"
+      ],
+      "retrieval_time_ms": 63.48609924316406,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q2",
+      "query": "What are the requirements for Frost Depth and Foundation Design in Cold Climates?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_002"
+      ],
+      "retrieved_docs": [
+        "en_snip_002",
+        "en_safety_004",
+        "en_problems_007"
+      ],
+      "retrieval_time_ms": 3.0727386474609375,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q3",
+      "query": "What are the properties of Concrete Grade C25/30 – Properties and Mix Design?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_001"
+      ],
+      "retrieved_docs": [
+        "en_material_001",
+        "en_guide_007",
+        "en_materials_011"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q4",
+      "query": "What are the properties of Structural Steel S355 – Mechanical Properties?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_002"
+      ],
+      "retrieved_docs": [
+        "en_material_002",
+        "en_materials_009",
+        "en_material_008"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q5",
+      "query": "How to calculate Concrete Volume and Rebar Estimate for Slab?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_001"
+      ],
+      "retrieved_docs": [
+        "en_calc_001",
+        "en_guide_007",
+        "en_calc_006"
+      ],
+      "retrieval_time_ms": 1.9996166229248047,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q6",
+      "query": "How to calculate Roof Load Calculation (Snow + Dead Load)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_002"
+      ],
+      "retrieved_docs": [
+        "en_calc_002",
+        "en_calc_004",
+        "en_calc_008"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q7",
+      "query": "How to implement Installing a Damp-Proof Course (DPC) in Masonry Walls?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_001"
+      ],
+      "retrieved_docs": [
+        "en_guide_001",
+        "en_problem_006",
+        "en_guide_003"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q8",
+      "query": "How to implement Best Practices for Concrete Curing?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_002"
+      ],
+      "retrieved_docs": [
+        "en_guide_002",
+        "en_guide_007",
+        "en_problem_003"
+      ],
+      "retrieval_time_ms": 2.000093460083008,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q9",
+      "query": "What are the safety rules for Fall Protection Requirements (OSHA 1926.501)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_001"
+      ],
+      "retrieved_docs": [
+        "en_safety_001",
+        "en_safety_006",
+        "en_safety_007"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q10",
+      "query": "What are the safety rules for Electrical Safety on Construction Sites (NFPA 70E)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_002"
+      ],
+      "retrieved_docs": [
+        "en_safety_002",
+        "en_safety_001",
+        "en_guides_013"
+      ],
+      "retrieval_time_ms": 1.0001659393310547,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q11",
+      "query": "What to do if Efflorescence on Brick Walls – Causes and Remediation occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problem_001"
+      ],
+      "retrieved_docs": [
+        "en_problem_001",
+        "en_problem_006",
+        "en_problem_004"
+      ],
+      "retrieval_time_ms": 2.9993057250976562,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q12",
+      "query": "What to do if Thermal Bridging at Balconies and Lintels occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problem_002"
+      ],
+      "retrieved_docs": [
+        "en_problem_002",
+        "en_standards_009",
+        "en_problem_006"
+      ],
+      "retrieval_time_ms": 1.9989013671875,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q13",
+      "query": "How to calculate Approximate Cost to Build a 100 m² Single-Family Home (EU)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_001"
+      ],
+      "retrieved_docs": [
+        "en_cost_001",
+        "en_cost_006",
+        "en_snip_006"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q14",
+      "query": "How to implement Installing Rigid Foam Insulation on Exterior Walls?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_003"
+      ],
+      "retrieved_docs": [
+        "en_guide_003",
+        "en_guide_006",
+        "en_materials_012"
+      ],
+      "retrieval_time_ms": 2.1195411682128906,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q15",
+      "query": "What are the properties of Plywood Grades for Formwork (BS 1088 vs. Local)?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_003"
+      ],
+      "retrieved_docs": [
+        "en_material_003",
+        "en_material_004",
+        "en_materials_009"
+      ],
+      "retrieval_time_ms": 1.0938644409179688,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q16",
+      "query": "What are the requirements for Minimum Reinforcement in Concrete Beams (ACI 318)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_003"
+      ],
+      "retrieved_docs": [
+        "en_snip_003",
+        "en_guide_007",
+        "en_material_008"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q17",
+      "query": "What are the requirements for Stair Design Requirements (IBC 2021)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_004"
+      ],
+      "retrieved_docs": [
+        "en_snip_004",
+        "en_standards_013",
+        "en_standards_012"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q18",
+      "query": "What are the properties of Properties of Cross-Laminated Timber (CLT)?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_004"
+      ],
+      "retrieved_docs": [
+        "en_material_004",
+        "en_materials_011",
+        "en_materials_009"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q19",
+      "query": "How to calculate Brickwork Quantity Estimate?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_003"
+      ],
+      "retrieved_docs": [
+        "en_calc_003",
+        "en_cost_003",
+        "en_calc_006"
+      ],
+      "retrieval_time_ms": 1.0008811950683594,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q20",
+      "query": "How to implement Installing Underfloor Heating in Concrete Slabs?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_004"
+      ],
+      "retrieved_docs": [
+        "en_guide_004",
+        "en_guides_009",
+        "en_problem_002"
+      ],
+      "retrieval_time_ms": 1.9996166229248047,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q21",
+      "query": "What are the safety rules for Silica Dust Exposure Limits (OSHA PEL)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_003"
+      ],
+      "retrieved_docs": [
+        "en_safety_003",
+        "en_safety_001",
+        "en_safety_007"
+      ],
+      "retrieval_time_ms": 1.0001659393310547,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q22",
+      "query": "What to do if Cracking in Concrete Slabs – Plastic Shrinkage occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problem_003"
+      ],
+      "retrieved_docs": [
+        "en_problem_003",
+        "en_guide_002",
+        "en_problem_002"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q23",
+      "query": "How to calculate Cost Comparison: Timber Frame vs. Masonry Wall?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_002"
+      ],
+      "retrieved_docs": [
+        "en_cost_002",
+        "en_calc_006",
+        "en_cost_003"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q24",
+      "query": "What are the properties of Expanded Polystyrene (EPS) Insulation – Performance Data?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_005"
+      ],
+      "retrieved_docs": [
+        "en_material_005",
+        "en_materials_009",
+        "en_guide_003"
+      ],
+      "retrieval_time_ms": 2.001523971557617,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q25",
+      "query": "What are the requirements for Fire Resistance of Structural Elements (EN 1992-1-2)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_005"
+      ],
+      "retrieved_docs": [
+        "en_snip_005",
+        "en_material_002",
+        "en_material_004"
+      ],
+      "retrieval_time_ms": 1.0008811950683594,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q26",
+      "query": "How to implement Waterproofing Flat Roofs with EPDM Membrane?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_005"
+      ],
+      "retrieved_docs": [
+        "en_guide_005",
+        "en_guide_008",
+        "en_guide_003"
+      ],
+      "retrieval_time_ms": 1.9998550415039062,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q27",
+      "query": "How to calculate Roof Rafter Size Calculation (Span 4 m)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_004"
+      ],
+      "retrieved_docs": [
+        "en_calc_004",
+        "en_calc_002",
+        "en_standards_010"
+      ],
+      "retrieval_time_ms": 2.001047134399414,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q28",
+      "query": "What are the safety rules for Trench Safety (OSHA 1926 Subpart P)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_004"
+      ],
+      "retrieved_docs": [
+        "en_safety_004",
+        "en_safety_001",
+        "en_safety_007"
+      ],
+      "retrieval_time_ms": 1.9996166229248047,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q29",
+      "query": "What to do if Mold Growth Behind Interior Insulation occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problem_004"
+      ],
+      "retrieved_docs": [
+        "en_problem_004",
+        "en_problems_007",
+        "en_guide_006"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q30",
+      "query": "How to calculate Labor Cost for Bricklaying (UK 2024)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_003"
+      ],
+      "retrieved_docs": [
+        "en_cost_003",
+        "en_cost_002",
+        "en_calc_003"
+      ],
+      "retrieval_time_ms": 2.5076866149902344,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q31",
+      "query": "What are the properties of Portland Cement Types (ASTM C150)?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_006"
+      ],
+      "retrieved_docs": [
+        "en_material_006",
+        "en_material_001",
+        "en_materials_011"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q32",
+      "query": "What are the requirements for Minimum Energy Performance (EU Energy Performance Directive)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_006"
+      ],
+      "retrieved_docs": [
+        "en_snip_006",
+        "en_snip_007",
+        "en_snip_001"
+      ],
+      "retrieval_time_ms": 1.0001659393310547,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q33",
+      "query": "How to implement Installing Cavity Wall Insulation?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_006"
+      ],
+      "retrieved_docs": [
+        "en_guide_006",
+        "en_guide_003",
+        "en_calc_006"
+      ],
+      "retrieval_time_ms": 2.101421356201172,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q34",
+      "query": "How to calculate Water Demand Calculation for Residential Building?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_005"
+      ],
+      "retrieved_docs": [
+        "en_calc_005",
+        "en_snip_006",
+        "en_calc_008"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q35",
+      "query": "What are the safety rules for Working with Asbestos (UK Control of Asbestos Regulations 2012)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_005"
+      ],
+      "retrieved_docs": [
+        "en_safety_005",
+        "en_safety_003",
+        "en_standards_009"
+      ],
+      "retrieval_time_ms": 1.9996166229248047,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q36",
+      "query": "What to do if Sagging Timber Floors – Diagnosis and Repair occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problem_005"
+      ],
+      "retrieved_docs": [
+        "en_problem_005",
+        "en_guides_009",
+        "en_standards_010"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q37",
+      "query": "How to calculate Cost of Installing Solar PV System (5 kW, EU)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_004"
+      ],
+      "retrieved_docs": [
+        "en_cost_004",
+        "en_cost_007",
+        "en_snip_006"
+      ],
+      "retrieval_time_ms": 2.090930938720703,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q38",
+      "query": "What are the properties of Glass Fiber Reinforced Concrete (GFRC) – Applications?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_007"
+      ],
+      "retrieved_docs": [
+        "en_material_007",
+        "en_materials_011",
+        "en_material_001"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q39",
+      "query": "What are the requirements for Acoustic Requirements for Party Walls (UK Part E)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_007"
+      ],
+      "retrieved_docs": [
+        "en_snip_007",
+        "en_snip_006",
+        "en_standards_014"
+      ],
+      "retrieval_time_ms": 2.1009445190429688,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q40",
+      "query": "How to implement Concrete Mix Design per ACI 211.1?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_007"
+      ],
+      "retrieved_docs": [
+        "en_guide_007",
+        "en_snip_003",
+        "en_material_001"
+      ],
+      "retrieval_time_ms": 2.0978450775146484,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q41",
+      "query": "How to calculate Heat Loss Calculation for Wall (U-value Method)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_006"
+      ],
+      "retrieved_docs": [
+        "en_calc_006",
+        "en_problem_002",
+        "en_guide_003"
+      ],
+      "retrieval_time_ms": 2.001047134399414,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q42",
+      "query": "What are the safety rules for Ladder Safety (OSHA 1926.1053)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_006"
+      ],
+      "retrieved_docs": [
+        "en_safety_006",
+        "en_safety_001",
+        "en_safety_002"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q43",
+      "query": "What to do if Blistering in Painted Masonry Surfaces occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problem_006"
+      ],
+      "retrieved_docs": [
+        "en_problem_006",
+        "en_problem_001",
+        "en_materials_010"
+      ],
+      "retrieval_time_ms": 1.0001659393310547,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q44",
+      "query": "How to calculate Cost of Geothermal Heating Installation?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_005"
+      ],
+      "retrieved_docs": [
+        "en_cost_005",
+        "en_cost_010",
+        "en_calc_006"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q45",
+      "query": "What are the properties of Steel Decking for Composite Floors?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_material_008"
+      ],
+      "retrieved_docs": [
+        "en_material_008",
+        "en_material_002",
+        "en_material_004"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q46",
+      "query": "What are the requirements for Accessibility Requirements (ADA Standards 2010)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_snip_008"
+      ],
+      "retrieved_docs": [
+        "en_snip_008",
+        "en_safety_001",
+        "en_standards_012"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q47",
+      "query": "How to implement Installing Green Roofs – Extensive Type?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guide_008"
+      ],
+      "retrieved_docs": [
+        "en_guide_008",
+        "en_guide_003",
+        "en_guide_001"
+      ],
+      "retrieval_time_ms": 3.000974655151367,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q48",
+      "query": "How to calculate Load Calculation for Residential Electrical Panel?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_007"
+      ],
+      "retrieved_docs": [
+        "en_calc_007",
+        "en_calc_008",
+        "en_snip_006"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q49",
+      "query": "What are the safety rules for Confined Space Entry Procedures?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_safety_007"
+      ],
+      "retrieved_docs": [
+        "en_safety_007",
+        "en_safety_001",
+        "en_standards_009"
+      ],
+      "retrieval_time_ms": 1.5025138854980469,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q50",
+      "query": "How to calculate Electrical Load Calculation for Single-Family Home (NEC Method)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_calc_008"
+      ],
+      "retrieved_docs": [
+        "en_calc_008",
+        "en_calc_007",
+        "en_electrical_001"
+      ],
+      "retrieval_time_ms": 2.101421356201172,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q51",
+      "query": "What are the requirements for Fire Stopping Requirements for Penetrations (IBC 718)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_standards_009"
+      ],
+      "retrieved_docs": [
+        "en_standards_009",
+        "en_snip_004",
+        "en_safety_007"
+      ],
+      "retrieval_time_ms": 2.114534378051758,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q52",
+      "query": "What are the properties of Properties of Structural Insulated Panels (SIPs)?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_materials_009"
+      ],
+      "retrieved_docs": [
+        "en_materials_009",
+        "en_material_005",
+        "en_material_002"
+      ],
+      "retrieval_time_ms": 2.096891403198242,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q53",
+      "query": "How to implement Installing Radiant Floor Heating with Timber Subfloor?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guides_009"
+      ],
+      "retrieved_docs": [
+        "en_guides_009",
+        "en_guide_004",
+        "en_problem_005"
+      ],
+      "retrieval_time_ms": 2.0012855529785156,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q54",
+      "query": "What to do if Condensation on Cold Water Pipes – Prevention occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problems_007"
+      ],
+      "retrieved_docs": [
+        "en_problems_007",
+        "en_problem_004",
+        "en_problem_002"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q55",
+      "query": "How to calculate Cost of Rewiring a 100 m² House (EU)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_006"
+      ],
+      "retrieved_docs": [
+        "en_cost_006",
+        "en_cost_001",
+        "en_cost_009"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q56",
+      "query": "What are the requirements for Maximum Span for Timber Floor Joists (BS 5268-6.1)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_standards_010"
+      ],
+      "retrieved_docs": [
+        "en_standards_010",
+        "en_guides_009",
+        "en_problem_005"
+      ],
+      "retrieval_time_ms": 2.503633499145508,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q57",
+      "query": "What are the properties of Lime Mortar vs. Cement Mortar for Historic Masonry?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_materials_010"
+      ],
+      "retrieved_docs": [
+        "en_materials_010",
+        "en_materials_011",
+        "en_calc_003"
+      ],
+      "retrieval_time_ms": 2.1157264709472656,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q58",
+      "query": "How to implement Installing a Backwater Valve to Prevent Sewage Backup?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guides_010"
+      ],
+      "retrieved_docs": [
+        "en_guides_010",
+        "en_guides_011",
+        "en_electrical_002"
+      ],
+      "retrieval_time_ms": 3.1197071075439453,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q59",
+      "query": "What to do if Loose Electrical Outlets – Causes and Fix occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problems_008"
+      ],
+      "retrieved_docs": [
+        "en_problems_008",
+        "en_problems_012",
+        "en_problems_010"
+      ],
+      "retrieval_time_ms": 2.001047134399414,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q60",
+      "query": "How to calculate Solar Battery Storage Cost (10 kWh System)?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_007"
+      ],
+      "retrieved_docs": [
+        "en_cost_007",
+        "en_cost_004",
+        "en_cost_005"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q61",
+      "query": "What are the requirements for Smoke Detector Placement (NFPA 72)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_standards_011"
+      ],
+      "retrieved_docs": [
+        "en_standards_011",
+        "en_standards_009",
+        "en_safety_002"
+      ],
+      "retrieval_time_ms": 2.000093460083008,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q62",
+      "query": "What are the properties of Properties of Fiber Cement Siding?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_materials_011"
+      ],
+      "retrieved_docs": [
+        "en_materials_011",
+        "en_material_007",
+        "en_material_004"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q63",
+      "query": "How to implement Installing a Sump Pump System?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guides_011"
+      ],
+      "retrieved_docs": [
+        "en_guides_011",
+        "en_guides_010",
+        "en_guides_014"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q64",
+      "query": "What to do if Flickering LED Lights – Diagnosis occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problems_009"
+      ],
+      "retrieved_docs": [
+        "en_problems_009",
+        "en_problems_012",
+        "en_problems_010"
+      ],
+      "retrieval_time_ms": 1.0001659393310547,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q65",
+      "query": "How to calculate Cost of Installing EV Charger at Home?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_008"
+      ],
+      "retrieved_docs": [
+        "en_cost_008",
+        "en_calc_007",
+        "en_cost_007"
+      ],
+      "retrieval_time_ms": 1.9998550415039062,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q66",
+      "query": "What are the requirements for Minimum Ceiling Height (IRC R305.1)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_standards_012"
+      ],
+      "retrieved_docs": [
+        "en_standards_012",
+        "en_snip_004",
+        "en_standards_014"
+      ],
+      "retrieval_time_ms": 2.0012855529785156,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q67",
+      "query": "What are the properties of Types of Insulation: Batt, Blown-In, and Spray Foam?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_materials_012"
+      ],
+      "retrieved_docs": [
+        "en_materials_012",
+        "en_materials_009",
+        "en_material_005"
+      ],
+      "retrieval_time_ms": 2.000570297241211,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q68",
+      "query": "How to implement Connecting a Generator to Home Electrical System?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guides_012"
+      ],
+      "retrieved_docs": [
+        "en_guides_012",
+        "en_guides_013",
+        "en_calc_008"
+      ],
+      "retrieval_time_ms": 2.0008087158203125,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q69",
+      "query": "What to do if Humming Noise from Electrical Panel occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problems_010"
+      ],
+      "retrieved_docs": [
+        "en_problems_010",
+        "en_problems_012",
+        "en_problems_009"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q70",
+      "query": "How to calculate Smart Home Wiring Cost Premium?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_009"
+      ],
+      "retrieved_docs": [
+        "en_cost_009",
+        "en_cost_006",
+        "en_cost_011"
+      ],
+      "retrieval_time_ms": 3.000497817993164,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q71",
+      "query": "What are the requirements for Stair Riser and Tread Uniformity (IBC 1011.5.1)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_standards_013"
+      ],
+      "retrieved_docs": [
+        "en_standards_013",
+        "en_snip_004",
+        "en_standards_009"
+      ],
+      "retrieval_time_ms": 3.0002593994140625,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q72",
+      "query": "How to implement Installing a Whole-House Surge Protector?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guides_013"
+      ],
+      "retrieved_docs": [
+        "en_guides_013",
+        "en_calc_007",
+        "en_electrical_003"
+      ],
+      "retrieval_time_ms": 2.5022029876708984,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q73",
+      "query": "What to do if Tripping Main Breaker – Causes occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problems_011"
+      ],
+      "retrieved_docs": [
+        "en_problems_011",
+        "en_electrical_005",
+        "en_problems_012"
+      ],
+      "retrieval_time_ms": 3.0007362365722656,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q74",
+      "query": "How to calculate Cost of Installing Central HVAC System?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_010"
+      ],
+      "retrieved_docs": [
+        "en_cost_010",
+        "en_cost_005",
+        "en_cost_009"
+      ],
+      "retrieval_time_ms": 2.50244140625,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q75",
+      "query": "What are the requirements for Egress Window Requirements (IRC R310)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_standards_014"
+      ],
+      "retrieved_docs": [
+        "en_standards_014",
+        "en_standards_012",
+        "en_snip_008"
+      ],
+      "retrieval_time_ms": 1.9993782043457031,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q76",
+      "query": "What are the properties of PEX Tubing Types: A, B, and C?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_materials_013"
+      ],
+      "retrieved_docs": [
+        "en_materials_013",
+        "en_guide_004",
+        "en_electrical_004"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q77",
+      "query": "How to implement Installing a Heat Pump Water Heater?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_guides_014"
+      ],
+      "retrieved_docs": [
+        "en_guides_014",
+        "en_guides_009",
+        "en_guide_004"
+      ],
+      "retrieval_time_ms": 1.9989013671875,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q78",
+      "query": "What to do if Burning Smell from Outlet – Emergency Response occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_problems_012"
+      ],
+      "retrieved_docs": [
+        "en_problems_012",
+        "en_problems_008",
+        "en_standards_009"
+      ],
+      "retrieval_time_ms": 2.000093460083008,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q79",
+      "query": "How to calculate Cost of Installing Home Network Wiring?",
+      "category": "calculations",
+      "relevant_docs": [
+        "en_cost_011"
+      ],
+      "retrieved_docs": [
+        "en_cost_011",
+        "en_cost_009",
+        "en_cost_006"
+      ],
+      "retrieval_time_ms": 3.000974655151367,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q80",
+      "query": "What are the requirements for Circuit Requirements for Kitchen Outlets (NEC 210.52)?",
+      "category": "standards",
+      "relevant_docs": [
+        "en_electrical_001"
+      ],
+      "retrieved_docs": [
+        "en_electrical_001",
+        "en_electrical_003",
+        "en_safety_002"
+      ],
+      "retrieval_time_ms": 1.9998550415039062,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q81",
+      "query": "How to implement Installing Conduit for Underground Electrical Feed?",
+      "category": "guides",
+      "relevant_docs": [
+        "en_electrical_002"
+      ],
+      "retrieved_docs": [
+        "en_electrical_002",
+        "en_guides_011",
+        "en_guides_010"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q82",
+      "query": "What are the safety rules for Arc-Fault Circuit Interrupter (AFCI) Requirements (NEC 210.12)?",
+      "category": "safety",
+      "relevant_docs": [
+        "en_electrical_003"
+      ],
+      "retrieved_docs": [
+        "en_electrical_003",
+        "en_safety_002",
+        "en_electrical_001"
+      ],
+      "retrieval_time_ms": 1.0004043579101562,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q83",
+      "query": "What are the properties of Comparison of NM-B vs. THHN/THWN-2 Wire?",
+      "category": "materials",
+      "relevant_docs": [
+        "en_electrical_004"
+      ],
+      "retrieved_docs": [
+        "en_electrical_004",
+        "en_materials_013",
+        "en_safety_002"
+      ],
+      "retrieval_time_ms": 1.9998550415039062,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    },
+    {
+      "query_id": "Q84",
+      "query": "What to do if Frequent Tripping of GFCI Outlets – Diagnosis occurs?",
+      "category": "problems",
+      "relevant_docs": [
+        "en_electrical_005"
+      ],
+      "retrieved_docs": [
+        "en_electrical_005",
+        "en_problems_012",
+        "en_problems_011"
+      ],
+      "retrieval_time_ms": 2.0003318786621094,
+      "metrics": {
+        "precision_at_1": 1.0,
+        "precision_at_3": 0.3333333333333333,
+        "precision_at_5": 0.2,
+        "recall_at_3": 1.0,
+        "recall_at_5": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg_at_3": 1.0,
+        "ndcg_at_5": 1.0
+      }
+    }
+  ]
+}

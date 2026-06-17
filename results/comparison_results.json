@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "precision_at_3": 0.18333333333333335,
+    "mrr": 0.525,
+    "num_queries": 20
+  },
+  "enhanced": {
+    "precision_at_3": 0.18333333333333335,
+    "mrr": 0.525,
+    "num_queries": 20
+  },
+  "improvements": {
+    "precision_at_3_change_percent": 0.0,
+    "mrr_change_percent": 0.0
+  }
+}

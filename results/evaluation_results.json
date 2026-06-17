@@ -1,0 +1,15 @@
+{
+  "baseline": {
+    "precision": 0.18333333333333335,
+    "mrr": 0.4666666666666666
+  },
+  "enhanced": {
+    "precision": 0.18333333333333335,
+    "mrr": 0.475
+  },
+  "improvements": {
+    "precision": 0.0,
+    "mrr": 1.7857142857142916
+  },
+  "target_achieved": false
+}

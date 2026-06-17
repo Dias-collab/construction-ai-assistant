@@ -1,21 +1,12 @@
-# Минимальные зависимости для Construction AI Assistant
-# Работает с Python 3.11+
-
-# Core RAG Components
-sentence-transformers==2.3.1
-anthropic==0.18.0
-
-# UI Framework
-streamlit==1.31.0
-
-# Utilities
-python-dotenv==1.0.0
-
-# NumPy (если установится)
-# numpy>=1.24.0
-
-# Опционально для разработки
-# tqdm==4.66.1
-# jupyter==1.0.0
-pandas 
+streamlit
+chromadb
+sentence-transformers
+scikit-learn
+matplotlib
+networkx
+python-dotenv
 numpy
+pandas
+umap-learn
+requests
+seaborn

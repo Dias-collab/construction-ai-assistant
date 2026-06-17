@@ -1,5 +1,5 @@
 # Construction AI Assistant
-
+VLinks: https://drive.google.com/file/d/1zk5_nWdSGA0rch4Bmsm6qOk1gjBdP3Yi/view?usp=sharing
 
 
 ###Main Idea
@@ -55,12 +55,7 @@ Roofing
 Finishing Materials
 Heating and Ventilation Systems
 
-4. Common Issues & Solutions
 
-Wall Cracks
-Freezing Corners
-Roof Leaks
-Incorrect Calculations
 
 #Data Structure Example
 json{
@@ -98,6 +93,9 @@ Component Diagram
        │  │     LLM      │ (Local Ollama 3b)         │
        │  └──────┬───────┘                           │
        │          ───────────────────────────────────
+       
+       
+       
        ▼
 ┌──────────────┐      ┌─────────────────┐
 │  Embeddings  │◄────►│  Vector Store   │
@@ -121,9 +119,9 @@ Technology Stack
 #Core Components
 
 Programming Language: Python 3.12+
-Vector Database: ChromaDB (локальная, персистентная)
-Embedding Model: sentence-transformers/paraphrase-multilingual-mpnet-base-v2 (для русского языка)
-LLM : Claude API (Anthropic) или OpenAI GPT-4
+Vector Database: ChromaDB
+Embedding Model: sentence-transformers/paraphrase-multilingual-mpnet-base-v2 
+LLM : Ollama
 UI Framework: Streamlit
 
 #Libraries

@@ -51,9 +51,7 @@ class ConstructionRAG:
     def _init_embedding_model(self):
         """Initialize embedding model."""
         try:
-            self.embedding_model = SentenceTransformer(
-                'paraphrase-multilingual-mpnet-base-v2'
-            )
+            self.embedding_model = SentenceTransformer('BAAI/bge-large-en-v1.5')
             st.sidebar.success("✅ Embedding model loaded")
         except Exception as e:
             st.sidebar.error(f"❌ Model error: {e}")

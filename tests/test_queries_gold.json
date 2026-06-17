@@ -1,0 +1,162 @@
+[
+  {
+    "id": "Q1",
+    "query": "How thick should I make walls for a two-story house with brick?",
+    "category": "standards",
+    "relevant_docs": ["en_snip_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["250 mm", "380 mm", "brick"]
+  },
+  {
+    "id": "Q2",
+    "query": "My garden walls keep cracking after winter - how deep should I dig the base?",
+    "category": "standards",
+    "relevant_docs": ["en_snip_002"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["frost depth", "drainage", "1.4–1.6 m"]
+  },
+  {
+    "id": "Q3",
+    "query": "What concrete should I use for a strong foundation that won't crack?",
+    "category": "materials",
+    "relevant_docs": ["en_material_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["380 kg", "cement", "compressive strength"]
+  },
+  {
+    "id": "Q4",
+    "query": "What's the size and weight of a normal red brick you buy at the store?",
+    "category": "materials",
+    "relevant_docs": ["en_material_002"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["250×120×65 mm", "3.3–3.6 kg"]
+  },
+  {
+    "id": "Q5",
+    "query": "I'm building a 10x10m garage foundation - how many 50kg cement bags do I need?",
+    "category": "calculations",
+    "relevant_docs": ["en_calc_001"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["380 kg", "per m³", "mix proportions"]
+  },
+  {
+    "id": "Q6",
+    "query": "Will my foundation hold a two-story house if I build it on clay soil?",
+    "category": "calculations",
+    "relevant_docs": ["en_calc_002"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["wall weight", "floor slabs", "snow load"]
+  },
+  {
+    "id": "Q7",
+    "query": "How to build a concrete foundation step by step for beginners?",
+    "category": "guides",
+    "relevant_docs": ["en_guide_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["layout", "trench", "reinforcement", "concrete pouring"]
+  },
+  {
+    "id": "Q8",
+    "query": "I want to save on heating bills - what's the best way to insulate exterior walls?",
+    "category": "guides",
+    "relevant_docs": ["en_guide_002"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["mineral wool", "adhesive", "anchors", "render"]
+  },
+  {
+    "id": "Q9",
+    "query": "What stuff should I wear so I don't fall off the roof when fixing tiles?",
+    "category": "safety",
+    "relevant_docs": ["en_safety_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["fall arrest system", "1.8 m", "hard hat"]
+  },
+  {
+    "id": "Q10",
+    "query": "How to make temporary power on site safe so no one gets shocked?",
+    "category": "safety",
+    "relevant_docs": ["en_safety_002"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["RCD/GFCI", "30 mA", "grounding"]
+  },
+  {
+    "id": "Q11",
+    "query": "Why are there cracks in my newly built house walls after the first winter?",
+    "category": "problems",
+    "relevant_docs": ["en_problem_001"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["foundation settlement", "thermal deformation"]
+  },
+  {
+    "id": "Q12",
+    "query": "Why are the corners of my house freezing in winter and I can't heat them up?",
+    "category": "problems",
+    "relevant_docs": ["en_problem_002"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["corner insulation", "thermal bridging", "heat loss"]
+  },
+  {
+    "id": "Q13",
+    "query": "Roughly how much money to build a 100m² house in 2024 including materials?",
+    "category": "calculations",
+    "relevant_docs": ["en_cost_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["cost estimate", "2,870,000 RUB", "28,700 RUB/m²"]
+  },
+  {
+    "id": "Q14",
+    "query": "Water keeps leaking into my basement through the walls - how to stop it?",
+    "category": "guides",
+    "relevant_docs": ["en_guide_003"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["bituminous coating", "sheet membranes", "crystalline penetrating"]
+  },
+  {
+    "id": "Q15",
+    "query": "What steel bars should I put in concrete footings for a small house?",
+    "category": "materials",
+    "relevant_docs": ["en_material_003"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["Grade A-III (A400)", "12–16 mm", "deformed bars"]
+  },
+  {
+    "id": "Q16",
+    "query": "What wall thickness does building code require for brick houses?",
+    "category": "standards",
+    "relevant_docs": ["en_snip_001"],
+    "difficulty": "easy",
+    "expected_answer_contains": ["250 mm", "380 mm", "SNiP"]
+  },
+  {
+    "id": "Q17",
+    "query": "How to pour concrete into wooden forms without getting cracks in the walls?",
+    "category": "guides",
+    "relevant_docs": ["en_guide_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["in layers", "vibration", "curing"]
+  },
+  {
+    "id": "Q18",
+    "query": "How deep must foundations be in areas where it freezes every winter?",
+    "category": "standards",
+    "relevant_docs": ["en_snip_002"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["frost depth", "soil type"]
+  },
+  {
+    "id": "Q19",
+    "query": "What does M300 concrete mean - is it strong enough for foundations?",
+    "category": "materials",
+    "relevant_docs": ["en_material_001"],
+    "difficulty": "medium",
+    "expected_answer_contains": ["295 kgf/cm²", "Class B22.5"]
+  },
+  {
+    "id": "Q20",
+    "query": "Water comes into my basement through the foundation walls - how to waterproof?",
+    "category": "guides",
+    "relevant_docs": ["en_guide_003"],
+    "difficulty": "hard",
+    "expected_answer_contains": ["waterproofing", "bitumen", "apron/footing drain"]
+  }
+]

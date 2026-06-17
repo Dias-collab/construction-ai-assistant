@@ -26,7 +26,6 @@ def test_imports():
     required_packages = [
         ('chromadb', 'ChromaDB'),
         ('sentence_transformers', 'Sentence Transformers'),
-        ('anthropic', 'Anthropic Claude'),
         ('streamlit', 'Streamlit'),
         ('dotenv', 'Python Dotenv'),
     ]
@@ -145,49 +144,6 @@ def test_llm_client():
     except Exception as e:
         logger.info(f"⚠️  Ollama not available: {e}")
     
-    # Check for Anthropic API key
-    logger.info("\nChecking for Anthropic API (Claude)...")
-    try:
-        import anthropic
-        
-        # Try to load from .env if it exists
-        api_key = os.getenv("ANTHROPIC_API_KEY")
-        
-        if not api_key:
-            logger.warning("⚠️  ANTHROPIC_API_KEY not found")
-            logger.info("\n💡 To use cloud API:")
-            logger.info("   1. Get key: https://console.anthropic.com/settings/keys")
-            logger.info("   2. Create .env file with: ANTHROPIC_API_KEY=your_key")
-            logger.info("\n💡 To use local LLM:")
-            logger.info("   1. Install Ollama: https://ollama.com/download")
-            logger.info("   2. Run: ollama pull llama3.2:3b")
-            return False
-        
-        logger.info("✅ API key found")
-        
-        # Test API call
-        client = anthropic.Anthropic(api_key=api_key)
-        
-        logger.info("Making test API call...")
-        message = client.messages.create(
-            model="claude-sonnet-4-20250514",
-            max_tokens=50,
-            messages=[
-                {"role": "user", "content": "Say 'Hello' in one word."}
-            ]
-        )
-        
-        response = message.content[0].text
-        logger.info(f"✅ Anthropic API connection - OK")
-        logger.info(f"✅ Test response: {response}")
-        
-        return True
-        
-    except Exception as e:
-        logger.error(f"❌ Anthropic API error: {e}")
-        logger.info("\n💡 Use Ollama instead (free and local):")
-
-        return False
 
 
 def test_rag_pipeline():
