@@ -58,6 +58,8 @@ logs/
 tmp/
 temp/
 *.tmp
+*.zip
+*.bak
 
 # Model weights (if cached locally)
 models/
